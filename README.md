@@ -16,7 +16,7 @@ Most clinical datasets hold many records per patient: heartbeats, sensor windows
 | INCART 12-lead | heartbeats | 32 | PhysioNet |
 | Icentia11k | heartbeats, 2 segments per patient | 4,446 | PhysioNet |
 | WESAD (wrist) | 60 s windows | 15 | Schmidt et al., 2018 |
-| FLCHAIN | one visit per person (control) | 7,874 | scikit-survival |
+| FLCHAIN | one visit per person (control) | 7,679 analysed | scikit-survival |
 
 All datasets are public. They are not stored in this repository; `download_data.sh` fetches them.
 
