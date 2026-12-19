@@ -1,0 +1,2201 @@
+rep,method,patient,cov
+0,marginal,100,1.0
+0,marginal,111,0.9948162111215834
+0,marginal,113,0.9983268265476855
+0,marginal,117,0.023483365949119372
+0,marginal,121,1.0
+0,marginal,200,0.9803770681031165
+0,marginal,202,0.887535145267104
+0,marginal,214,0.9729849424269265
+0,marginal,219,0.8387546468401487
+0,marginal,231,0.9961759082217974
+0,marginal,232,0.3048368953880765
+0,patient-weighted,100,1.0
+0,patient-weighted,111,0.9816211121583411
+0,patient-weighted,113,0.9955382041271612
+0,patient-weighted,117,0.019569471624266144
+0,patient-weighted,121,1.0
+0,patient-weighted,200,0.9719122739515198
+0,patient-weighted,202,0.8739456419868791
+0,patient-weighted,214,0.9596988485385297
+0,patient-weighted,219,0.7899628252788105
+0,patient-weighted,231,0.9936265137029955
+0,patient-weighted,232,0.25984251968503935
+0,class-conditional,100,1.0
+0,class-conditional,111,0.9919886899151744
+0,class-conditional,113,0.9966536530953709
+0,class-conditional,117,0.02217873450750163
+0,class-conditional,121,1.0
+0,class-conditional,200,0.9672951135051943
+0,class-conditional,202,0.8865979381443299
+0,class-conditional,214,0.9424269264836138
+0,class-conditional,219,0.8164498141263941
+0,class-conditional,231,0.9961759082217974
+0,class-conditional,232,0.7559055118110236
+0,patient-weighted class-conditional,100,1.0
+0,patient-weighted class-conditional,111,0.9915174363807728
+0,patient-weighted class-conditional,113,0.9966536530953709
+0,patient-weighted class-conditional,117,0.02217873450750163
+0,patient-weighted class-conditional,121,1.0
+0,patient-weighted class-conditional,200,0.9769141977683724
+0,patient-weighted class-conditional,202,0.8865979381443299
+0,patient-weighted class-conditional,214,0.9658990256864481
+0,patient-weighted class-conditional,219,0.8187732342007435
+0,patient-weighted class-conditional,231,0.9961759082217974
+0,patient-weighted class-conditional,232,0.858830146231721
+1,marginal,103,0.9995196926032661
+1,marginal,113,0.9760178471834914
+1,marginal,117,0.009784735812133072
+1,marginal,200,0.9445940746440938
+1,marginal,212,0.9989075018208303
+1,marginal,213,0.621114188981225
+1,marginal,214,0.8972542072630647
+1,marginal,219,0.7272304832713755
+1,marginal,231,0.988527724665392
+1,marginal,232,0.23059617547806524
+1,marginal,233,0.4907377315567111
+1,patient-weighted,103,0.9995196926032661
+1,patient-weighted,113,0.9721137757947574
+1,patient-weighted,117,0.007827788649706457
+1,patient-weighted,200,0.938822624086187
+1,patient-weighted,212,0.9981791697013839
+1,patient-weighted,213,0.5044629116651277
+1,patient-weighted,214,0.87466784765279
+1,patient-weighted,219,0.70817843866171
+1,patient-weighted,231,0.9866156787762906
+1,patient-weighted,232,0.22609673790776152
+1,patient-weighted,233,0.4865128371790705
+1,class-conditional,103,1.0
+1,class-conditional,113,0.9743446737311768
+1,class-conditional,117,0.008480104370515329
+1,class-conditional,200,0.9245863793766833
+1,class-conditional,212,0.9985433357611071
+1,class-conditional,213,0.6386580486303478
+1,class-conditional,214,0.8697962798937112
+1,class-conditional,219,0.7174721189591078
+1,class-conditional,231,0.9872530274059911
+1,class-conditional,232,0.6692913385826772
+1,class-conditional,233,0.4595385115372116
+1,patient-weighted class-conditional,103,1.0
+1,patient-weighted class-conditional,113,0.9709983268265476
+1,patient-weighted class-conditional,117,0.007827788649706457
+1,patient-weighted class-conditional,200,0.9380530973451328
+1,patient-weighted class-conditional,212,0.9981791697013839
+1,patient-weighted class-conditional,213,0.5804863034779932
+1,patient-weighted class-conditional,214,0.8640389725420726
+1,patient-weighted class-conditional,219,0.7026022304832714
+1,patient-weighted class-conditional,231,0.9859783301465902
+1,patient-weighted class-conditional,232,0.749718785151856
+1,patient-weighted class-conditional,233,0.4874878128046799
+2,marginal,103,1.0
+2,marginal,105,0.9434697855750487
+2,marginal,113,0.9854991634132738
+2,marginal,200,0.9580607926125433
+2,marginal,202,0.8626991565135895
+2,marginal,210,0.7420694864048338
+2,marginal,219,0.7527881040892194
+2,marginal,221,0.8853608247422681
+2,marginal,222,0.819024586860137
+2,marginal,232,0.24184476940382452
+2,marginal,233,0.4988625284367891
+2,patient-weighted,103,1.0
+2,patient-weighted,105,0.9730994152046784
+2,patient-weighted,113,0.9983268265476855
+2,patient-weighted,200,0.9819161215852251
+2,patient-weighted,202,0.8903467666354264
+2,patient-weighted,210,0.8130664652567976
+2,patient-weighted,219,0.8452602230483272
+2,patient-weighted,221,0.9505154639175257
+2,patient-weighted,222,0.9064893188230552
+2,patient-weighted,232,0.3217097862767154
+2,patient-weighted,233,0.5274618134546636
+2,class-conditional,103,1.0
+2,class-conditional,105,0.9364522417153996
+2,class-conditional,113,0.9827105409927496
+2,class-conditional,200,0.9522893420546364
+2,class-conditional,202,0.8650421743205249
+2,class-conditional,210,0.7398036253776435
+2,class-conditional,219,0.7453531598513011
+2,class-conditional,221,0.8734020618556702
+2,class-conditional,222,0.8206368399838775
+2,class-conditional,232,0.9004499437570304
+2,class-conditional,233,0.49853753656158595
+2,patient-weighted class-conditional,103,1.0
+2,patient-weighted class-conditional,105,0.9536062378167641
+2,patient-weighted class-conditional,113,0.9899609592861126
+2,patient-weighted class-conditional,200,0.9649865332820315
+2,patient-weighted class-conditional,202,0.8762886597938144
+2,patient-weighted class-conditional,210,0.7692598187311178
+2,patient-weighted class-conditional,219,0.7746282527881041
+2,patient-weighted class-conditional,221,0.9010309278350516
+2,patient-weighted class-conditional,222,0.8597339782345829
+2,patient-weighted class-conditional,232,0.9156355455568054
+2,patient-weighted class-conditional,233,0.5076373090672733
+3,marginal,100,1.0
+3,marginal,105,0.9937621832358674
+3,marginal,121,1.0
+3,marginal,123,0.9986807387862797
+3,marginal,202,0.9418931583880038
+3,marginal,210,0.8893504531722054
+3,marginal,213,0.9569098184056632
+3,marginal,214,0.9933569530558016
+3,marginal,221,0.9975257731958763
+3,marginal,233,0.6382840428989275
+3,marginal,234,0.989821882951654
+3,patient-weighted,100,1.0
+3,patient-weighted,105,0.9953216374269006
+3,patient-weighted,121,1.0
+3,patient-weighted,123,0.9986807387862797
+3,patient-weighted,202,0.9498594189315839
+3,patient-weighted,210,0.9112537764350453
+3,patient-weighted,213,0.9621421975992613
+3,patient-weighted,214,0.9937998228520815
+3,patient-weighted,221,0.9987628865979381
+3,patient-weighted,233,0.6652583685407865
+3,patient-weighted,234,0.9916394038531443
+3,class-conditional,100,1.0
+3,class-conditional,105,0.9668615984405458
+3,class-conditional,121,1.0
+3,class-conditional,123,0.9980211081794196
+3,class-conditional,202,0.8978444236176195
+3,class-conditional,210,0.8251510574018127
+3,class-conditional,213,0.9522930132348415
+3,class-conditional,214,0.9441984056687334
+3,class-conditional,221,0.9608247422680413
+3,class-conditional,233,0.49788755281117975
+3,class-conditional,234,0.995274445656125
+3,patient-weighted class-conditional,100,1.0
+3,patient-weighted class-conditional,105,0.9855750487329434
+3,patient-weighted class-conditional,121,1.0
+3,patient-weighted class-conditional,123,0.9980211081794196
+3,patient-weighted class-conditional,202,0.9189315838800375
+3,patient-weighted class-conditional,210,0.8651812688821753
+3,patient-weighted class-conditional,213,0.9929208987380732
+3,patient-weighted class-conditional,214,0.9880425155004429
+3,patient-weighted class-conditional,221,0.9884536082474227
+3,patient-weighted class-conditional,233,0.5807604809879753
+3,patient-weighted class-conditional,234,0.9967284623773174
+4,marginal,100,1.0
+4,marginal,105,0.9805068226120858
+4,marginal,111,0.9967012252591895
+4,marginal,212,1.0
+4,marginal,213,0.9375192366882118
+4,marginal,219,0.862453531598513
+4,marginal,222,0.9230149133413946
+4,marginal,231,0.9974506054811982
+4,marginal,232,0.3644544431946007
+4,marginal,233,0.5485862853428665
+4,marginal,234,0.9843693202471828
+4,patient-weighted,100,1.0
+4,patient-weighted,105,0.9902534113060428
+4,patient-weighted,111,0.9990574929311969
+4,patient-weighted,212,1.0
+4,patient-weighted,213,0.9516774392120653
+4,patient-weighted,219,0.900092936802974
+4,patient-weighted,222,0.9564691656590084
+4,patient-weighted,231,0.9993626513702996
+4,patient-weighted,232,0.4752530933633296
+4,patient-weighted,233,0.6028599285017875
+4,patient-weighted,234,0.9880043620501636
+4,class-conditional,100,1.0
+4,class-conditional,105,0.9738791423001949
+4,class-conditional,111,0.9971724787935909
+4,class-conditional,212,1.0
+4,class-conditional,213,0.9606032625423208
+4,class-conditional,219,0.8703531598513011
+4,class-conditional,222,0.9343006852075776
+4,class-conditional,231,0.9980879541108987
+4,class-conditional,232,0.6749156355455568
+4,class-conditional,233,0.5433864153396165
+4,class-conditional,234,0.990185387131952
+4,patient-weighted class-conditional,100,1.0
+4,patient-weighted class-conditional,105,0.9789473684210527
+4,patient-weighted class-conditional,111,0.9990574929311969
+4,patient-weighted class-conditional,212,1.0
+4,patient-weighted class-conditional,213,0.96398891966759
+4,patient-weighted class-conditional,219,0.8968401486988847
+4,patient-weighted class-conditional,222,0.9540507859733979
+4,patient-weighted class-conditional,231,0.9987253027405991
+4,patient-weighted class-conditional,232,0.39032620922384703
+4,patient-weighted class-conditional,233,0.5895352616184596
+4,patient-weighted class-conditional,234,0.9861868411486732
+5,marginal,103,1.0
+5,marginal,105,0.9925925925925926
+5,marginal,117,0.15590345727332028
+5,marginal,123,0.9986807387862797
+5,marginal,210,0.8795317220543807
+5,marginal,212,1.0
+5,marginal,213,0.9547553093259464
+5,marginal,214,0.9920283436669619
+5,marginal,222,0.9609028617492946
+5,marginal,228,1.0
+5,marginal,234,0.9883678662304617
+5,patient-weighted,103,1.0
+5,patient-weighted,105,0.9910331384015595
+5,patient-weighted,117,0.13372472276581865
+5,patient-weighted,123,0.9986807387862797
+5,patient-weighted,210,0.8716012084592145
+5,patient-weighted,212,1.0
+5,patient-weighted,213,0.9522930132348415
+5,patient-weighted,214,0.9911426040744021
+5,patient-weighted,222,0.958484482063684
+5,patient-weighted,228,1.0
+5,patient-weighted,234,0.9880043620501636
+5,class-conditional,103,1.0
+5,class-conditional,105,0.9692007797270955
+5,class-conditional,117,0.04435746901500326
+5,class-conditional,123,0.9980211081794196
+5,class-conditional,210,0.8311933534743202
+5,class-conditional,212,1.0
+5,class-conditional,213,0.9553708833487227
+5,class-conditional,214,0.9490699734278122
+5,class-conditional,222,0.9270455461507456
+5,class-conditional,228,0.9921989273525109
+5,class-conditional,234,0.9960014540167212
+5,patient-weighted class-conditional,103,1.0
+5,patient-weighted class-conditional,105,0.9614035087719298
+5,patient-weighted class-conditional,117,0.02217873450750163
+5,patient-weighted class-conditional,123,0.9934036939313984
+5,patient-weighted class-conditional,210,0.7892749244712991
+5,patient-weighted class-conditional,212,0.9996358339402768
+5,patient-weighted class-conditional,213,0.9649122807017544
+5,patient-weighted class-conditional,214,0.9397697077059345
+5,patient-weighted class-conditional,222,0.8887545344619106
+5,patient-weighted class-conditional,228,0.9951243295953194
+5,patient-weighted class-conditional,234,0.9938204289349327
+6,marginal,100,0.9995596653456627
+6,marginal,103,1.0
+6,marginal,105,0.9516569200779728
+6,marginal,113,0.9882877858337981
+6,marginal,117,0.015655577299412915
+6,marginal,121,0.999462654486835
+6,marginal,123,0.991424802110818
+6,marginal,221,0.8931958762886598
+6,marginal,232,0.2469066366704162
+6,marginal,233,0.5027624309392266
+6,marginal,234,0.9756452199200291
+6,patient-weighted,100,0.9995596653456627
+6,patient-weighted,103,1.0
+6,patient-weighted,105,0.9485380116959065
+6,patient-weighted,113,0.9866146123814835
+6,patient-weighted,117,0.015003261578604044
+6,patient-weighted,121,0.999462654486835
+6,patient-weighted,123,0.991424802110818
+6,patient-weighted,221,0.8915463917525773
+6,patient-weighted,232,0.2452193475815523
+6,patient-weighted,233,0.5011374715632109
+6,patient-weighted,234,0.9727371864776445
+6,class-conditional,100,0.9995596653456627
+6,class-conditional,103,1.0
+6,class-conditional,105,0.9426900584795321
+6,class-conditional,113,0.9854991634132738
+6,class-conditional,117,0.014350945857795172
+6,class-conditional,121,0.99892530897367
+6,class-conditional,123,0.9907651715039578
+6,class-conditional,221,0.8841237113402062
+6,class-conditional,232,0.46062992125984253
+6,class-conditional,233,0.5008124796880078
+6,class-conditional,234,0.9778262450018175
+6,patient-weighted class-conditional,100,0.9995596653456627
+6,patient-weighted class-conditional,103,1.0
+6,patient-weighted class-conditional,105,0.9419103313840156
+6,patient-weighted class-conditional,113,0.9854991634132738
+6,patient-weighted class-conditional,117,0.012393998695368558
+6,patient-weighted class-conditional,121,0.99892530897367
+6,patient-weighted class-conditional,123,0.9901055408970977
+6,patient-weighted class-conditional,221,0.88
+6,patient-weighted class-conditional,232,0.9150731158605174
+6,patient-weighted class-conditional,233,0.5037374065648359
+6,patient-weighted class-conditional,234,0.985459832788077
+7,marginal,103,1.0
+7,marginal,105,0.9937621832358674
+7,marginal,111,0.9990574929311969
+7,marginal,121,1.0
+7,marginal,200,0.990765679107349
+7,marginal,210,0.8957703927492447
+7,marginal,214,0.9933569530558016
+7,marginal,221,0.9979381443298969
+7,marginal,222,0.9685610640870617
+7,marginal,231,0.9993626513702996
+7,marginal,233,0.6425089372765681
+7,patient-weighted,103,1.0
+7,patient-weighted,105,0.9953216374269006
+7,patient-weighted,111,0.9995287464655985
+7,patient-weighted,121,1.0
+7,patient-weighted,200,0.9923047325894575
+7,patient-weighted,210,0.9135196374622356
+7,patient-weighted,214,0.9937998228520815
+7,patient-weighted,221,0.9987628865979381
+7,patient-weighted,222,0.977428456267634
+7,patient-weighted,231,0.9993626513702996
+7,patient-weighted,233,0.6694832629184271
+7,class-conditional,103,1.0
+7,class-conditional,105,0.9660818713450292
+7,class-conditional,111,0.9924599434495759
+7,class-conditional,121,1.0
+7,class-conditional,200,0.9746056175452097
+7,class-conditional,210,0.7983383685800605
+7,class-conditional,214,0.9592559787422498
+7,class-conditional,221,0.9352577319587629
+7,class-conditional,222,0.898428053204353
+7,class-conditional,231,0.9961759082217974
+7,class-conditional,233,0.5190120246993826
+7,patient-weighted class-conditional,103,1.0
+7,patient-weighted class-conditional,105,0.9789473684210527
+7,patient-weighted class-conditional,111,0.9976437323279924
+7,patient-weighted class-conditional,121,1.0
+7,patient-weighted class-conditional,200,0.9746056175452097
+7,patient-weighted class-conditional,210,0.8530966767371602
+7,patient-weighted class-conditional,214,0.95837023914969
+7,patient-weighted class-conditional,221,0.9913402061855671
+7,patient-weighted class-conditional,222,0.9488109633212415
+7,patient-weighted class-conditional,231,0.9987253027405991
+7,patient-weighted class-conditional,233,0.5742606434839129
+8,marginal,100,1.0
+8,marginal,121,1.0
+8,marginal,123,0.9934036939313984
+8,marginal,200,0.9753751442862639
+8,marginal,210,0.7828549848942599
+8,marginal,212,0.9996358339402768
+8,marginal,219,0.8057620817843866
+8,marginal,222,0.8730350665054414
+8,marginal,231,0.9949012109623965
+8,marginal,232,0.2755905511811024
+8,marginal,233,0.5138121546961326
+8,patient-weighted,100,1.0
+8,patient-weighted,121,1.0
+8,patient-weighted,123,0.9980211081794196
+8,patient-weighted,200,0.987687572143132
+8,patient-weighted,210,0.8568731117824774
+8,patient-weighted,212,1.0
+8,patient-weighted,219,0.8856877323420075
+8,patient-weighted,222,0.9415558242644095
+8,patient-weighted,231,0.9993626513702996
+8,patient-weighted,232,0.4251968503937008
+8,patient-weighted,233,0.5784855378615534
+8,class-conditional,100,1.0
+8,class-conditional,121,1.0
+8,class-conditional,123,0.9920844327176781
+8,class-conditional,200,0.9657560600230858
+8,class-conditional,210,0.7677492447129909
+8,class-conditional,212,0.9992716678805535
+8,class-conditional,219,0.7764869888475836
+8,class-conditional,222,0.8613462313583232
+8,class-conditional,231,0.9923518164435946
+8,class-conditional,232,0.8948256467941508
+8,class-conditional,233,0.5079623009424764
+8,patient-weighted class-conditional,100,1.0
+8,patient-weighted class-conditional,121,1.0
+8,patient-weighted class-conditional,123,0.9980211081794196
+8,patient-weighted class-conditional,200,0.9826856483262794
+8,patient-weighted class-conditional,210,0.8379909365558912
+8,patient-weighted class-conditional,212,1.0
+8,patient-weighted class-conditional,219,0.8684944237918215
+8,patient-weighted class-conditional,222,0.9326884320838371
+8,patient-weighted class-conditional,231,0.9980879541108987
+8,patient-weighted class-conditional,232,0.6192350956130483
+8,patient-weighted class-conditional,233,0.5576860578485537
+9,marginal,113,1.0
+9,marginal,121,1.0
+9,marginal,200,0.990765679107349
+9,marginal,202,0.9423617619493908
+9,marginal,212,1.0
+9,marginal,213,0.9578331794398276
+9,marginal,219,0.9191449814126395
+9,marginal,221,0.9975257731958763
+9,marginal,228,1.0
+9,marginal,231,0.9993626513702996
+9,marginal,233,0.6405589860253493
+9,patient-weighted,113,1.0
+9,patient-weighted,121,1.0
+9,patient-weighted,200,0.9919199692189303
+9,patient-weighted,202,0.950328022492971
+9,patient-weighted,212,1.0
+9,patient-weighted,213,0.9636811326562019
+9,patient-weighted,219,0.9395910780669146
+9,patient-weighted,221,0.9987628865979381
+9,patient-weighted,228,1.0
+9,patient-weighted,231,0.9993626513702996
+9,patient-weighted,233,0.6675333116672083
+9,class-conditional,113,0.9988845510317903
+9,class-conditional,121,1.0
+9,class-conditional,200,0.9826856483262794
+9,class-conditional,202,0.9001874414245549
+9,class-conditional,212,1.0
+9,class-conditional,213,0.9901508156355802
+9,class-conditional,219,0.858271375464684
+9,class-conditional,221,0.9616494845360825
+9,class-conditional,228,0.999512432959532
+9,class-conditional,231,0.9968132568514978
+9,class-conditional,233,0.5440363990900228
+9,patient-weighted class-conditional,113,0.9994422755158952
+9,patient-weighted class-conditional,121,1.0
+9,patient-weighted class-conditional,200,0.9861485186610235
+9,patient-weighted class-conditional,202,0.922211808809747
+9,patient-weighted class-conditional,212,1.0
+9,patient-weighted class-conditional,213,0.9861495844875346
+9,patient-weighted class-conditional,219,0.8907992565055762
+9,patient-weighted class-conditional,221,0.9925773195876288
+9,patient-weighted class-conditional,228,0.999512432959532
+9,patient-weighted class-conditional,231,0.9987253027405991
+9,patient-weighted class-conditional,233,0.5892102697432564
+10,marginal,105,0.9645224171539961
+10,marginal,111,0.9844486333647502
+10,marginal,113,0.9960959286112661
+10,marginal,117,0.020874103065883887
+10,marginal,200,0.9738360908041555
+10,marginal,210,0.7787009063444109
+10,marginal,214,0.9636846767050488
+10,marginal,221,0.9212371134020618
+10,marginal,222,0.8661829907295445
+10,marginal,231,0.9936265137029955
+10,marginal,232,0.2688413948256468
+10,patient-weighted,105,0.9426900584795321
+10,patient-weighted,111,0.9476908576814326
+10,patient-weighted,113,0.9854991634132738
+10,patient-weighted,117,0.01304631441617743
+10,patient-weighted,200,0.9565217391304348
+10,patient-weighted,210,0.7413141993957704
+10,patient-weighted,214,0.9317980513728964
+10,patient-weighted,221,0.8837113402061856
+10,patient-weighted,222,0.8153970173317211
+10,patient-weighted,231,0.9904397705544933
+10,patient-weighted,232,0.24128233970753657
+10,class-conditional,105,0.9485380116959065
+10,class-conditional,111,0.9627709707822809
+10,class-conditional,113,0.9888455103179029
+10,class-conditional,117,0.016307893020221786
+10,class-conditional,200,0.954213158907272
+10,class-conditional,210,0.7552870090634441
+10,class-conditional,214,0.9171833480956598
+10,class-conditional,221,0.8931958762886598
+10,class-conditional,222,0.8500604594921403
+10,class-conditional,231,0.9917144678138942
+10,class-conditional,232,0.8329583802024747
+10,patient-weighted class-conditional,105,0.9461988304093567
+10,patient-weighted class-conditional,111,0.9613572101790764
+10,patient-weighted class-conditional,113,0.9882877858337981
+10,patient-weighted class-conditional,117,0.016307893020221786
+10,patient-weighted class-conditional,200,0.951135051943055
+10,patient-weighted class-conditional,210,0.7515105740181269
+10,patient-weighted class-conditional,214,0.9131975199291408
+10,patient-weighted class-conditional,221,0.8923711340206185
+10,patient-weighted class-conditional,222,0.8464328899637243
+10,patient-weighted class-conditional,231,0.9917144678138942
+10,patient-weighted class-conditional,232,0.47244094488188976
+11,marginal,100,1.0
+11,marginal,103,1.0
+11,marginal,105,0.9953216374269006
+11,marginal,111,0.9995287464655985
+11,marginal,113,1.0
+11,marginal,121,1.0
+11,marginal,219,0.9368029739776952
+11,marginal,222,0.9762192664248287
+11,marginal,231,0.9993626513702996
+11,marginal,232,0.6906636670416197
+11,marginal,234,0.9916394038531443
+11,patient-weighted,100,1.0
+11,patient-weighted,103,1.0
+11,patient-weighted,105,0.9953216374269006
+11,patient-weighted,111,0.9995287464655985
+11,patient-weighted,113,1.0
+11,patient-weighted,121,1.0
+11,patient-weighted,219,0.9516728624535316
+11,patient-weighted,222,0.98105602579605
+11,patient-weighted,231,0.9993626513702996
+11,patient-weighted,232,0.7210348706411699
+11,patient-weighted,234,0.9920029080334424
+11,class-conditional,100,1.0
+11,class-conditional,103,1.0
+11,class-conditional,105,0.9847953216374269
+11,class-conditional,111,0.9995287464655985
+11,class-conditional,113,1.0
+11,class-conditional,121,1.0
+11,class-conditional,219,0.945631970260223
+11,class-conditional,222,0.9794437726723095
+11,class-conditional,231,0.9987253027405991
+11,class-conditional,232,0.7412823397075365
+11,class-conditional,234,0.9930934205743366
+11,patient-weighted class-conditional,100,1.0
+11,patient-weighted class-conditional,103,1.0
+11,patient-weighted class-conditional,105,0.9871345029239766
+11,patient-weighted class-conditional,111,0.9995287464655985
+11,patient-weighted class-conditional,113,1.0
+11,patient-weighted class-conditional,121,1.0
+11,patient-weighted class-conditional,219,0.9549256505576208
+11,patient-weighted class-conditional,222,0.9818621523579202
+11,patient-weighted class-conditional,231,0.9987253027405991
+11,patient-weighted class-conditional,232,0.7165354330708661
+11,patient-weighted class-conditional,234,0.9923664122137404
+12,marginal,103,1.0
+12,marginal,105,0.9937621832358674
+12,marginal,111,0.9990574929311969
+12,marginal,113,1.0
+12,marginal,121,1.0
+12,marginal,210,0.8897280966767371
+12,marginal,212,1.0
+12,marginal,214,0.9933569530558016
+12,marginal,219,0.9177509293680297
+12,marginal,221,0.9975257731958763
+12,marginal,233,0.6382840428989275
+12,patient-weighted,103,1.0
+12,patient-weighted,105,0.9953216374269006
+12,patient-weighted,111,0.9995287464655985
+12,patient-weighted,113,1.0
+12,patient-weighted,121,1.0
+12,patient-weighted,210,0.9123867069486404
+12,patient-weighted,212,1.0
+12,patient-weighted,214,0.9937998228520815
+12,patient-weighted,219,0.9395910780669146
+12,patient-weighted,221,0.9987628865979381
+12,patient-weighted,233,0.6675333116672083
+12,class-conditional,103,1.0
+12,class-conditional,105,0.9653021442495127
+12,class-conditional,111,0.9929311969839774
+12,class-conditional,113,0.9966536530953709
+12,class-conditional,121,1.0
+12,class-conditional,210,0.7987160120845922
+12,class-conditional,212,0.9996358339402768
+12,class-conditional,214,0.9472984942426926
+12,class-conditional,219,0.8280669144981413
+12,class-conditional,221,0.937319587628866
+12,class-conditional,233,0.514787130321742
+12,patient-weighted class-conditional,103,1.0
+12,patient-weighted class-conditional,105,0.979337231968811
+12,patient-weighted class-conditional,111,0.9971724787935909
+12,patient-weighted class-conditional,113,0.9988845510317903
+12,patient-weighted class-conditional,121,1.0
+12,patient-weighted class-conditional,210,0.8527190332326284
+12,patient-weighted class-conditional,212,1.0
+12,patient-weighted class-conditional,214,0.9805137289636847
+12,patient-weighted class-conditional,219,0.8763940520446096
+12,patient-weighted class-conditional,221,0.9810309278350515
+12,patient-weighted class-conditional,233,0.5680857978550536
+13,marginal,100,1.0
+13,marginal,103,1.0
+13,marginal,111,0.9995287464655985
+13,marginal,200,0.9923047325894575
+13,marginal,202,0.9512652296157451
+13,marginal,212,1.0
+13,marginal,214,0.9937998228520815
+13,marginal,222,0.9778315195485692
+13,marginal,231,0.9993626513702996
+13,marginal,232,0.7075365579302587
+13,marginal,234,0.9920029080334424
+13,patient-weighted,100,1.0
+13,patient-weighted,103,1.0
+13,patient-weighted,111,0.9995287464655985
+13,patient-weighted,200,0.9923047325894575
+13,patient-weighted,202,0.9531396438612934
+13,patient-weighted,212,1.0
+13,patient-weighted,214,0.9942426926483614
+13,patient-weighted,222,0.9802498992341797
+13,patient-weighted,231,0.9993626513702996
+13,patient-weighted,232,0.7204724409448819
+13,patient-weighted,234,0.9920029080334424
+13,class-conditional,100,1.0
+13,class-conditional,103,1.0
+13,class-conditional,111,0.9995287464655985
+13,class-conditional,200,0.9792227779915352
+13,class-conditional,202,0.9526710402999062
+13,class-conditional,212,1.0
+13,class-conditional,214,0.9632418069087688
+13,class-conditional,222,0.9814590890769851
+13,class-conditional,231,0.9987253027405991
+13,class-conditional,232,0.8953880764904387
+13,class-conditional,234,0.9956379498364231
+13,patient-weighted class-conditional,100,1.0
+13,patient-weighted class-conditional,103,1.0
+13,patient-weighted class-conditional,111,0.9995287464655985
+13,patient-weighted class-conditional,200,0.987687572143132
+13,patient-weighted class-conditional,202,0.9550140581068416
+13,patient-weighted class-conditional,212,1.0
+13,patient-weighted class-conditional,214,0.9853852967227635
+13,patient-weighted class-conditional,222,0.9814590890769851
+13,patient-weighted class-conditional,231,0.9987253027405991
+13,patient-weighted class-conditional,232,0.6192350956130483
+13,patient-weighted class-conditional,234,0.9912758996728462
+14,marginal,105,0.9925925925925926
+14,marginal,111,0.9990574929311969
+14,marginal,113,0.9994422755158952
+14,marginal,117,0.16177429876060012
+14,marginal,123,0.9986807387862797
+14,marginal,212,1.0
+14,marginal,213,0.9550630963373345
+14,marginal,214,0.9920283436669619
+14,marginal,219,0.9112453531598513
+14,marginal,222,0.9637243047158404
+14,marginal,234,0.9883678662304617
+14,patient-weighted,105,0.9922027290448343
+14,patient-weighted,111,0.9990574929311969
+14,patient-weighted,113,0.9994422755158952
+14,patient-weighted,117,0.14285714285714285
+14,patient-weighted,123,0.9986807387862797
+14,patient-weighted,212,1.0
+14,patient-weighted,213,0.953524161280394
+14,patient-weighted,214,0.991585473870682
+14,patient-weighted,219,0.9024163568773235
+14,patient-weighted,222,0.9592906086255543
+14,patient-weighted,234,0.9880043620501636
+14,class-conditional,105,0.9707602339181286
+14,class-conditional,111,0.9967012252591895
+14,class-conditional,113,0.9988845510317903
+14,class-conditional,117,0.05870841487279843
+14,class-conditional,123,0.9980211081794196
+14,class-conditional,212,1.0
+14,class-conditional,213,0.9559864573714989
+14,class-conditional,214,0.9508414526129318
+14,class-conditional,219,0.8619888475836431
+14,class-conditional,222,0.9338976219266425
+14,class-conditional,234,0.9963649581970193
+14,patient-weighted class-conditional,105,0.9629629629629629
+14,patient-weighted class-conditional,111,0.9905749293119699
+14,patient-weighted class-conditional,113,0.9966536530953709
+14,patient-weighted class-conditional,117,0.02217873450750163
+14,patient-weighted class-conditional,123,0.9940633245382586
+14,patient-weighted class-conditional,212,0.9996358339402768
+14,patient-weighted class-conditional,213,0.9707602339181286
+14,patient-weighted class-conditional,214,0.9455270150575731
+14,patient-weighted class-conditional,219,0.8131970260223048
+14,patient-weighted class-conditional,222,0.8919790407093914
+14,patient-weighted class-conditional,234,0.9941839331152308
+15,marginal,103,1.0
+15,marginal,105,0.9925925925925926
+15,marginal,200,0.990765679107349
+15,marginal,202,0.9395501405810684
+15,marginal,210,0.8821752265861027
+15,marginal,219,0.9112453531598513
+15,marginal,221,0.996701030927835
+15,marginal,228,1.0
+15,marginal,231,0.9993626513702996
+15,marginal,233,0.6243093922651933
+15,marginal,234,0.9883678662304617
+15,patient-weighted,103,1.0
+15,patient-weighted,105,0.9953216374269006
+15,patient-weighted,200,0.9915352058484033
+15,patient-weighted,202,0.9479850046860356
+15,patient-weighted,210,0.9074773413897281
+15,patient-weighted,219,0.9363382899628253
+15,patient-weighted,221,0.9987628865979381
+15,patient-weighted,228,1.0
+15,patient-weighted,231,0.9993626513702996
+15,patient-weighted,233,0.6626584335391615
+15,patient-weighted,234,0.9916394038531443
+15,class-conditional,103,1.0
+15,class-conditional,105,0.9551656920077972
+15,class-conditional,200,0.9672951135051943
+15,class-conditional,202,0.8744142455482662
+15,class-conditional,210,0.7658610271903323
+15,class-conditional,219,0.7699814126394052
+15,class-conditional,221,0.8964948453608247
+15,class-conditional,228,0.9960994636762555
+15,class-conditional,231,0.9923518164435946
+15,class-conditional,233,0.5089372765680859
+15,class-conditional,234,0.989821882951654
+15,patient-weighted class-conditional,103,1.0
+15,patient-weighted class-conditional,105,0.9688109161793372
+15,patient-weighted class-conditional,200,0.9738360908041555
+15,patient-weighted class-conditional,202,0.895032802249297
+15,patient-weighted class-conditional,210,0.8115558912386707
+15,patient-weighted class-conditional,219,0.8447955390334573
+15,patient-weighted class-conditional,221,0.9501030927835051
+15,patient-weighted class-conditional,228,0.9975621647976597
+15,patient-weighted class-conditional,231,0.9968132568514978
+15,patient-weighted class-conditional,233,0.5248618784530387
+15,patient-weighted class-conditional,234,0.9883678662304617
+16,marginal,100,1.0
+16,marginal,111,0.9995287464655985
+16,marginal,121,1.0
+16,marginal,213,0.9621421975992613
+16,marginal,214,0.9937998228520815
+16,marginal,219,0.9363382899628253
+16,marginal,221,0.9987628865979381
+16,marginal,222,0.9762192664248287
+16,marginal,228,1.0
+16,marginal,231,0.9993626513702996
+16,marginal,232,0.6850393700787402
+16,patient-weighted,100,1.0
+16,patient-weighted,111,0.9995287464655985
+16,patient-weighted,121,1.0
+16,patient-weighted,213,0.96398891966759
+16,patient-weighted,214,0.9942426926483614
+16,patient-weighted,219,0.9474907063197026
+16,patient-weighted,221,0.9987628865979381
+16,patient-weighted,222,0.9790407093913744
+16,patient-weighted,228,1.0
+16,patient-weighted,231,0.9993626513702996
+16,patient-weighted,232,0.7165354330708661
+16,class-conditional,100,1.0
+16,class-conditional,111,0.9995287464655985
+16,class-conditional,121,1.0
+16,class-conditional,213,0.9630655586334257
+16,class-conditional,214,0.9588131089459699
+16,class-conditional,219,0.9400557620817844
+16,class-conditional,221,0.9987628865979381
+16,class-conditional,222,0.9786376461104394
+16,class-conditional,228,0.9956118966357874
+16,class-conditional,231,0.9987253027405991
+16,class-conditional,232,0.876265466816648
+16,patient-weighted class-conditional,100,1.0
+16,patient-weighted class-conditional,111,0.9995287464655985
+16,patient-weighted class-conditional,121,1.0
+16,patient-weighted class-conditional,213,0.9855340104647584
+16,patient-weighted class-conditional,214,0.9867139061116031
+16,patient-weighted class-conditional,219,0.9563197026022305
+16,patient-weighted class-conditional,221,0.9995876288659794
+16,patient-weighted class-conditional,222,0.9822652156388553
+16,patient-weighted class-conditional,228,0.999512432959532
+16,patient-weighted class-conditional,231,0.9987253027405991
+16,patient-weighted class-conditional,232,0.7367829021372329
+17,marginal,105,0.9762183235867447
+17,marginal,111,0.9962299717247879
+17,marginal,113,0.9988845510317903
+17,marginal,117,0.03261578604044357
+17,marginal,200,0.9826856483262794
+17,marginal,202,0.8955014058106842
+17,marginal,213,0.9319790704832256
+17,marginal,228,0.999512432959532
+17,marginal,231,0.9968132568514978
+17,marginal,232,0.34139482564679413
+17,marginal,234,0.9829153035259905
+17,patient-weighted,105,0.9676413255360624
+17,patient-weighted,111,0.9910461828463714
+17,patient-weighted,113,0.9966536530953709
+17,patient-weighted,117,0.021526418786692758
+17,patient-weighted,200,0.9769141977683724
+17,patient-weighted,202,0.8809746954076851
+17,patient-weighted,213,0.9113573407202216
+17,patient-weighted,228,0.9990248659190639
+17,patient-weighted,231,0.9961759082217974
+17,patient-weighted,232,0.28852643419572555
+17,patient-weighted,234,0.9810977826245002
+17,class-conditional,105,0.9715399610136453
+17,class-conditional,111,0.9967012252591895
+17,class-conditional,113,0.9988845510317903
+17,class-conditional,117,0.046966731898238745
+17,class-conditional,200,0.9688341669873028
+17,class-conditional,202,0.8973758200562324
+17,class-conditional,213,0.9633733456448138
+17,class-conditional,228,0.9960994636762555
+17,class-conditional,231,0.9974506054811982
+17,class-conditional,232,0.3678290213723285
+17,class-conditional,234,0.9843693202471828
+17,patient-weighted class-conditional,105,0.9672514619883041
+17,patient-weighted class-conditional,111,0.9962299717247879
+17,patient-weighted class-conditional,113,0.9988845510317903
+17,patient-weighted class-conditional,117,0.033920417482061316
+17,patient-weighted class-conditional,200,0.9611388995767602
+17,patient-weighted class-conditional,202,0.8955014058106842
+17,patient-weighted class-conditional,213,0.9578331794398276
+17,patient-weighted class-conditional,228,0.9936616284739151
+17,patient-weighted class-conditional,231,0.9968132568514978
+17,patient-weighted class-conditional,232,0.4094488188976378
+17,patient-weighted class-conditional,234,0.985459832788077
+18,marginal,103,0.9995196926032661
+18,marginal,105,0.9235867446393762
+18,marginal,113,0.9726715002788623
+18,marginal,117,0.007827788649706457
+18,marginal,121,0.9973132724341752
+18,marginal,210,0.7016616314199395
+18,marginal,212,0.9981791697013839
+18,marginal,213,0.5096952908587258
+18,marginal,221,0.8507216494845361
+18,marginal,232,0.22609673790776152
+18,marginal,233,0.48683782905427364
+18,patient-weighted,103,0.9995196926032661
+18,patient-weighted,105,0.9192982456140351
+18,patient-weighted,113,0.9709983268265476
+18,patient-weighted,117,0.006523157208088715
+18,patient-weighted,121,0.9973132724341752
+18,patient-weighted,210,0.699773413897281
+18,patient-weighted,212,0.9981791697013839
+18,patient-weighted,213,0.46999076638965837
+18,patient-weighted,221,0.8482474226804124
+18,patient-weighted,232,0.2215973003374578
+18,patient-weighted,233,0.48521286967825805
+18,class-conditional,103,1.0
+18,class-conditional,105,0.9165692007797271
+18,class-conditional,113,0.9709983268265476
+18,class-conditional,117,0.007827788649706457
+18,class-conditional,121,0.9978506179473401
+18,class-conditional,210,0.706570996978852
+18,class-conditional,212,0.9981791697013839
+18,class-conditional,213,0.5734072022160664
+18,class-conditional,221,0.8490721649484536
+18,class-conditional,232,0.4983127109111361
+18,class-conditional,233,0.4809879753006175
+18,patient-weighted class-conditional,103,1.0
+18,patient-weighted class-conditional,105,0.9130604288499026
+18,patient-weighted class-conditional,113,0.9682097044060234
+18,patient-weighted class-conditional,117,0.005870841487279843
+18,patient-weighted class-conditional,121,0.9978506179473401
+18,patient-weighted class-conditional,210,0.7061933534743202
+18,patient-weighted class-conditional,212,0.9981791697013839
+18,patient-weighted class-conditional,213,0.5349338257925516
+18,patient-weighted class-conditional,221,0.8449484536082474
+18,patient-weighted class-conditional,232,0.9083239595050618
+18,patient-weighted class-conditional,233,0.48391290217744554
+19,marginal,103,1.0
+19,marginal,113,0.9994422755158952
+19,marginal,123,0.9986807387862797
+19,marginal,202,0.9231490159325211
+19,marginal,210,0.8651812688821753
+19,marginal,213,0.9504462911665128
+19,marginal,214,0.9902568644818424
+19,marginal,219,0.8949814126394052
+19,marginal,222,0.951229343006852
+19,marginal,228,1.0
+19,marginal,233,0.5957101072473188
+19,patient-weighted,103,1.0
+19,patient-weighted,113,1.0
+19,patient-weighted,123,0.9986807387862797
+19,patient-weighted,202,0.9465791940018744
+19,patient-weighted,210,0.9040785498489426
+19,patient-weighted,213,0.9615266235764851
+19,patient-weighted,214,0.9937998228520815
+19,patient-weighted,219,0.9316914498141264
+19,patient-weighted,222,0.9742039500201531
+19,patient-weighted,228,1.0
+19,patient-weighted,233,0.6571335716607085
+19,class-conditional,103,1.0
+19,class-conditional,113,0.9860568878973787
+19,class-conditional,123,0.9907651715039578
+19,class-conditional,202,0.8678537956888472
+19,class-conditional,210,0.7492447129909365
+19,class-conditional,213,0.9144352108341028
+19,class-conditional,214,0.9043401240035429
+19,class-conditional,219,0.7518587360594795
+19,class-conditional,222,0.837968561064087
+19,class-conditional,228,0.9873232569478303
+19,class-conditional,233,0.4621384465388365
+19,patient-weighted class-conditional,103,1.0
+19,patient-weighted class-conditional,113,0.9983268265476855
+19,patient-weighted class-conditional,123,0.9967018469656992
+19,patient-weighted class-conditional,202,0.8931583880037488
+19,patient-weighted class-conditional,210,0.8164652567975831
+19,patient-weighted class-conditional,213,0.9904586026469683
+19,patient-weighted class-conditional,214,0.9738706820194862
+19,patient-weighted class-conditional,219,0.8396840148698885
+19,patient-weighted class-conditional,222,0.9072954453849255
+19,patient-weighted class-conditional,228,0.999512432959532
+19,patient-weighted class-conditional,233,0.5261618459538512
+20,marginal,111,0.9990574929311969
+20,marginal,117,0.1095890410958904
+20,marginal,121,1.0
+20,marginal,123,0.9986807387862797
+20,marginal,202,0.9203373945641987
+20,marginal,210,0.8636706948640483
+20,marginal,212,1.0
+20,marginal,213,0.9495229301323485
+20,marginal,219,0.8907992565055762
+20,marginal,221,0.9925773195876288
+20,marginal,234,0.9876408578698656
+20,patient-weighted,111,0.9971724787935909
+20,patient-weighted,117,0.08806262230919765
+20,patient-weighted,121,1.0
+20,patient-weighted,123,0.9980211081794196
+20,patient-weighted,202,0.9142455482661668
+20,patient-weighted,210,0.8557401812688822
+20,patient-weighted,212,1.0
+20,patient-weighted,213,0.9473684210526315
+20,patient-weighted,219,0.8838289962825279
+20,patient-weighted,221,0.9868041237113402
+20,patient-weighted,234,0.9872773536895675
+20,class-conditional,111,0.9797360980207351
+20,class-conditional,117,0.020221787345075015
+20,class-conditional,121,1.0
+20,class-conditional,123,0.9927440633245382
+20,class-conditional,202,0.8786316776007498
+20,class-conditional,210,0.7737915407854985
+20,class-conditional,212,0.9996358339402768
+20,class-conditional,213,0.9615266235764851
+20,class-conditional,219,0.7820631970260223
+20,class-conditional,221,0.911340206185567
+20,class-conditional,234,0.9912758996728462
+20,patient-weighted class-conditional,111,0.94062205466541
+20,patient-weighted class-conditional,117,0.012393998695368558
+20,patient-weighted class-conditional,121,0.99892530897367
+20,patient-weighted class-conditional,123,0.9894459102902374
+20,patient-weighted class-conditional,202,0.8655107778819119
+20,patient-weighted class-conditional,210,0.7492447129909365
+20,patient-weighted class-conditional,212,0.9989075018208303
+20,patient-weighted class-conditional,213,0.8873499538319483
+20,patient-weighted class-conditional,219,0.7472118959107806
+20,patient-weighted class-conditional,221,0.8750515463917525
+20,patient-weighted class-conditional,234,0.9847328244274809
+21,marginal,103,1.0
+21,marginal,113,0.9966536530953709
+21,marginal,117,0.021526418786692758
+21,marginal,212,0.9996358339402768
+21,marginal,213,0.9113573407202216
+21,marginal,214,0.9689991142604074
+21,marginal,219,0.8145910780669146
+21,marginal,222,0.8823055219669488
+21,marginal,228,0.9990248659190639
+21,marginal,231,0.9961759082217974
+21,marginal,233,0.5160870978225545
+21,patient-weighted,103,1.0
+21,patient-weighted,113,0.9983268265476855
+21,patient-weighted,117,0.025440313111545987
+21,patient-weighted,212,1.0
+21,patient-weighted,213,0.9255155432440751
+21,patient-weighted,214,0.9760850310008857
+21,patient-weighted,219,0.8447955390334573
+21,patient-weighted,222,0.9052801289802499
+21,patient-weighted,228,0.999512432959532
+21,patient-weighted,231,0.9968132568514978
+21,patient-weighted,233,0.5261618459538512
+21,class-conditional,103,1.0
+21,class-conditional,113,0.9648633575013943
+21,class-conditional,117,0.0045662100456621
+21,class-conditional,212,0.9978150036416606
+21,class-conditional,213,0.4930747922437673
+21,class-conditional,214,0.8387953941541186
+21,class-conditional,219,0.6863382899628253
+21,class-conditional,222,0.7750906892382105
+21,class-conditional,228,0.9834227206240859
+21,class-conditional,231,0.9834289356277884
+21,class-conditional,233,0.4657133571660709
+21,patient-weighted class-conditional,103,1.0
+21,patient-weighted class-conditional,113,0.9604015616285555
+21,patient-weighted class-conditional,117,0.0045662100456621
+21,patient-weighted class-conditional,212,0.9974508375819373
+21,patient-weighted class-conditional,213,0.4450600184672207
+21,patient-weighted class-conditional,214,0.8308237378210807
+21,patient-weighted class-conditional,219,0.6719330855018587
+21,patient-weighted class-conditional,222,0.7625957275292221
+21,patient-weighted class-conditional,228,0.9834227206240859
+21,patient-weighted class-conditional,231,0.982791586998088
+21,patient-weighted class-conditional,233,0.4783880402989925
+22,marginal,100,1.0
+22,marginal,111,0.9995287464655985
+22,marginal,121,1.0
+22,marginal,202,0.957357075913777
+22,marginal,210,0.9240936555891238
+22,marginal,212,1.0
+22,marginal,221,1.0
+22,marginal,222,0.9830713422007256
+22,marginal,228,1.0
+22,marginal,231,0.9993626513702996
+22,marginal,234,0.9934569247546347
+22,patient-weighted,100,1.0
+22,patient-weighted,111,0.9995287464655985
+22,patient-weighted,121,1.0
+22,patient-weighted,202,0.9582942830365511
+22,patient-weighted,210,0.9297583081570997
+22,patient-weighted,212,1.0
+22,patient-weighted,221,1.0
+22,patient-weighted,222,0.9830713422007256
+22,patient-weighted,228,1.0
+22,patient-weighted,231,0.9993626513702996
+22,patient-weighted,234,0.9938204289349327
+22,class-conditional,100,1.0
+22,class-conditional,111,0.9995287464655985
+22,class-conditional,121,1.0
+22,class-conditional,202,0.9526710402999062
+22,class-conditional,210,0.9112537764350453
+22,class-conditional,212,1.0
+22,class-conditional,221,0.9991752577319588
+22,class-conditional,222,0.9818621523579202
+22,class-conditional,228,0.9975621647976597
+22,class-conditional,231,0.9993626513702996
+22,class-conditional,234,0.9978189749182116
+22,patient-weighted class-conditional,100,1.0
+22,patient-weighted class-conditional,111,0.9995287464655985
+22,patient-weighted class-conditional,121,1.0
+22,patient-weighted class-conditional,202,0.9531396438612934
+22,patient-weighted class-conditional,210,0.9116314199395771
+22,patient-weighted class-conditional,212,1.0
+22,patient-weighted class-conditional,221,0.9991752577319588
+22,patient-weighted class-conditional,222,0.9806529625151149
+22,patient-weighted class-conditional,228,0.999512432959532
+22,patient-weighted class-conditional,231,0.9987253027405991
+22,patient-weighted class-conditional,234,0.9905488913122501
+23,marginal,113,0.9894032348020078
+23,marginal,117,0.015655577299412915
+23,marginal,121,0.999462654486835
+23,marginal,202,0.866447985004686
+23,marginal,212,0.9989075018208303
+23,marginal,213,0.8811942136041859
+23,marginal,214,0.9397697077059345
+23,marginal,219,0.7648698884758365
+23,marginal,221,0.8936082474226804
+23,marginal,222,0.8347440548166062
+23,marginal,233,0.5030874228144296
+23,patient-weighted,113,0.9938650306748467
+23,patient-weighted,117,0.019569471624266144
+23,patient-weighted,121,1.0
+23,patient-weighted,202,0.8734770384254921
+23,patient-weighted,212,0.9996358339402768
+23,patient-weighted,213,0.9008925823330255
+23,patient-weighted,214,0.9574844995571302
+23,patient-weighted,219,0.7839219330855018
+23,patient-weighted,221,0.911340206185567
+23,patient-weighted,222,0.8609431680773881
+23,patient-weighted,233,0.5099122521936952
+23,class-conditional,113,0.9503625209146681
+23,class-conditional,117,0.001304631441617743
+23,class-conditional,121,0.9806555615260613
+23,class-conditional,202,0.8252108716026242
+23,class-conditional,212,0.9945375091041515
+23,class-conditional,213,0.2683902739304401
+23,class-conditional,214,0.7236492471213464
+23,class-conditional,219,0.5776022304832714
+23,class-conditional,221,0.8028865979381443
+23,class-conditional,222,0.713422007255139
+23,class-conditional,233,0.4403639909002275
+23,patient-weighted class-conditional,113,0.9436698271054099
+23,patient-weighted class-conditional,117,0.001304631441617743
+23,patient-weighted class-conditional,121,0.9580870499731328
+23,patient-weighted class-conditional,202,0.8205248359887535
+23,patient-weighted class-conditional,212,0.9934450109249818
+23,patient-weighted class-conditional,213,0.26408125577100644
+23,patient-weighted class-conditional,214,0.7201062887511072
+23,patient-weighted class-conditional,219,0.5487918215613383
+23,patient-weighted class-conditional,221,0.7954639175257732
+23,patient-weighted class-conditional,222,0.6977025392986699
+23,patient-weighted class-conditional,233,0.45271368215794605
+24,marginal,100,1.0
+24,marginal,103,1.0
+24,marginal,105,0.9750487329434698
+24,marginal,111,0.9962299717247879
+24,marginal,117,0.028701891715590344
+24,marginal,121,1.0
+24,marginal,202,0.8940955951265229
+24,marginal,214,0.978742249778565
+24,marginal,228,0.999512432959532
+24,marginal,231,0.9968132568514978
+24,marginal,233,0.5359116022099447
+24,patient-weighted,100,1.0
+24,patient-weighted,103,1.0
+24,patient-weighted,105,0.9816764132553606
+24,patient-weighted,111,0.9967012252591895
+24,patient-weighted,117,0.06131767775603392
+24,patient-weighted,121,1.0
+24,patient-weighted,202,0.901593252108716
+24,patient-weighted,214,0.9862710363153233
+24,patient-weighted,228,0.999512432959532
+24,patient-weighted,231,0.9987253027405991
+24,patient-weighted,233,0.5563860903477413
+24,class-conditional,100,0.9995596653456627
+24,class-conditional,103,1.0
+24,class-conditional,105,0.9372319688109162
+24,class-conditional,111,0.9458058435438266
+24,class-conditional,117,0.012393998695368558
+24,class-conditional,121,0.99892530897367
+24,class-conditional,202,0.8673851921274601
+24,class-conditional,214,0.9105403011514615
+24,class-conditional,228,0.9917113603120429
+24,class-conditional,231,0.9904397705544933
+24,class-conditional,233,0.495937601559961
+24,patient-weighted class-conditional,100,0.9995596653456627
+24,patient-weighted class-conditional,103,1.0
+24,patient-weighted class-conditional,105,0.9352826510721247
+24,patient-weighted class-conditional,111,0.94062205466541
+24,patient-weighted class-conditional,117,0.012393998695368558
+24,patient-weighted class-conditional,121,0.99892530897367
+24,patient-weighted class-conditional,202,0.8650421743205249
+24,patient-weighted class-conditional,214,0.9096545615589017
+24,patient-weighted class-conditional,228,0.9907362262311068
+24,patient-weighted class-conditional,231,0.9904397705544933
+24,patient-weighted class-conditional,233,0.49658758531036723
+25,marginal,105,0.9937621832358674
+25,marginal,111,0.9990574929311969
+25,marginal,113,1.0
+25,marginal,202,0.9423617619493908
+25,marginal,210,0.8957703927492447
+25,marginal,214,0.9933569530558016
+25,marginal,219,0.9205390334572491
+25,marginal,222,0.9685610640870617
+25,marginal,228,1.0
+25,marginal,232,0.5995500562429696
+25,marginal,234,0.989821882951654
+25,patient-weighted,105,0.9953216374269006
+25,patient-weighted,111,0.9995287464655985
+25,patient-weighted,113,1.0
+25,patient-weighted,202,0.9479850046860356
+25,patient-weighted,210,0.9086102719033232
+25,patient-weighted,214,0.9937998228520815
+25,patient-weighted,219,0.9363382899628253
+25,patient-weighted,222,0.9762192664248287
+25,patient-weighted,228,1.0
+25,patient-weighted,232,0.6850393700787402
+25,patient-weighted,234,0.9916394038531443
+25,class-conditional,105,0.9832358674463938
+25,class-conditional,111,0.9990574929311969
+25,class-conditional,113,1.0
+25,class-conditional,202,0.9432989690721649
+25,class-conditional,210,0.8912386706948641
+25,class-conditional,214,0.9588131089459699
+25,class-conditional,219,0.9265799256505576
+25,class-conditional,222,0.9713825070536074
+25,class-conditional,228,0.9956118966357874
+25,class-conditional,232,0.4358830146231721
+25,class-conditional,234,0.9883678662304617
+25,patient-weighted class-conditional,105,0.9875243664717349
+25,patient-weighted class-conditional,111,0.9995287464655985
+25,patient-weighted class-conditional,113,1.0
+25,patient-weighted class-conditional,202,0.9512652296157451
+25,patient-weighted class-conditional,210,0.9108761329305136
+25,patient-weighted class-conditional,214,0.9813994685562445
+25,patient-weighted class-conditional,219,0.9423791821561338
+25,patient-weighted class-conditional,222,0.9794437726723095
+25,patient-weighted class-conditional,228,0.9990248659190639
+25,patient-weighted class-conditional,232,0.9156355455568054
+25,patient-weighted class-conditional,234,0.9978189749182116
+26,marginal,100,0.9995596653456627
+26,marginal,103,1.0
+26,marginal,113,0.9871723368655884
+26,marginal,117,0.015655577299412915
+26,marginal,200,0.9622931896883417
+26,marginal,210,0.7484894259818731
+26,marginal,219,0.7602230483271375
+26,marginal,221,0.8923711340206185
+26,marginal,222,0.8274889157597742
+26,marginal,231,0.9917144678138942
+26,marginal,233,0.5021124471888203
+26,patient-weighted,100,1.0
+26,patient-weighted,103,1.0
+26,patient-weighted,113,0.9944227551589515
+26,patient-weighted,117,0.019569471624266144
+26,patient-weighted,200,0.9715275105809927
+26,patient-weighted,210,0.7734138972809668
+26,patient-weighted,219,0.7848513011152416
+26,patient-weighted,221,0.9129896907216495
+26,patient-weighted,222,0.8617492946392583
+26,patient-weighted,231,0.9936265137029955
+26,patient-weighted,233,0.5099122521936952
+26,class-conditional,100,0.9995596653456627
+26,class-conditional,103,1.0
+26,class-conditional,113,0.9721137757947574
+26,class-conditional,117,0.008480104370515329
+26,class-conditional,200,0.9453636013851482
+26,class-conditional,210,0.7126132930513596
+26,class-conditional,219,0.712360594795539
+26,class-conditional,221,0.8503092783505155
+26,class-conditional,222,0.7920193470374849
+26,class-conditional,231,0.9872530274059911
+26,class-conditional,233,0.49496262593435164
+26,patient-weighted class-conditional,100,0.9995596653456627
+26,patient-weighted class-conditional,103,1.0
+26,patient-weighted class-conditional,113,0.9682097044060234
+26,patient-weighted class-conditional,117,0.007175472928897586
+26,patient-weighted class-conditional,200,0.9422854944209311
+26,patient-weighted class-conditional,210,0.7054380664652568
+26,patient-weighted class-conditional,219,0.695631970260223
+26,patient-weighted class-conditional,221,0.845360824742268
+26,patient-weighted class-conditional,222,0.7787182587666264
+26,patient-weighted class-conditional,231,0.9853409815168898
+26,patient-weighted class-conditional,233,0.48976275593110175
+27,marginal,100,1.0
+27,marginal,105,0.9937621832358674
+27,marginal,111,0.9990574929311969
+27,marginal,113,0.9994422755158952
+27,marginal,202,0.9409559512652296
+27,marginal,210,0.8867069486404834
+27,marginal,219,0.9144981412639405
+27,marginal,222,0.9657396211205159
+27,marginal,228,1.0
+27,marginal,231,0.9993626513702996
+27,marginal,232,0.5669291338582677
+27,patient-weighted,100,1.0
+27,patient-weighted,105,0.9953216374269006
+27,patient-weighted,111,0.9995287464655985
+27,patient-weighted,113,1.0
+27,patient-weighted,202,0.9489222118088098
+27,patient-weighted,210,0.9112537764350453
+27,patient-weighted,219,0.9368029739776952
+27,patient-weighted,222,0.9766223297057638
+27,patient-weighted,228,1.0
+27,patient-weighted,231,0.9993626513702996
+27,patient-weighted,232,0.6906636670416197
+27,class-conditional,100,1.0
+27,class-conditional,105,0.9836257309941521
+27,class-conditional,111,0.9990574929311969
+27,class-conditional,113,1.0
+27,class-conditional,202,0.9447047797563262
+27,class-conditional,210,0.8916163141993958
+27,class-conditional,219,0.9247211895910781
+27,class-conditional,222,0.9725916968964128
+27,class-conditional,228,0.9965870307167235
+27,class-conditional,231,0.9987253027405991
+27,class-conditional,232,0.9015748031496063
+27,patient-weighted class-conditional,100,1.0
+27,patient-weighted class-conditional,105,0.9847953216374269
+27,patient-weighted class-conditional,111,0.9995287464655985
+27,patient-weighted class-conditional,113,1.0
+27,patient-weighted class-conditional,202,0.950796626054358
+27,patient-weighted class-conditional,210,0.9037009063444109
+27,patient-weighted class-conditional,219,0.9419144981412639
+27,patient-weighted class-conditional,222,0.9778315195485692
+27,patient-weighted class-conditional,228,0.9970745977571916
+27,patient-weighted class-conditional,231,0.9987253027405991
+27,patient-weighted class-conditional,232,0.6732283464566929
+28,marginal,105,0.9949317738791423
+28,marginal,111,0.9990574929311969
+28,marginal,121,1.0
+28,marginal,200,0.9911504424778761
+28,marginal,210,0.9029456193353474
+28,marginal,213,0.9596799015081564
+28,marginal,214,0.9937998228520815
+28,marginal,219,0.9289033457249071
+28,marginal,231,0.9993626513702996
+28,marginal,232,0.6524184476940382
+28,marginal,234,0.9909123954925482
+28,patient-weighted,105,0.9953216374269006
+28,patient-weighted,111,0.9995287464655985
+28,patient-weighted,121,1.0
+28,patient-weighted,200,0.9919199692189303
+28,patient-weighted,210,0.9123867069486404
+28,patient-weighted,213,0.9633733456448138
+28,patient-weighted,214,0.9937998228520815
+28,patient-weighted,219,0.9386617100371747
+28,patient-weighted,231,0.9993626513702996
+28,patient-weighted,232,0.6968503937007874
+28,patient-weighted,234,0.9916394038531443
+28,class-conditional,105,0.9812865497076023
+28,class-conditional,111,0.9995287464655985
+28,class-conditional,121,1.0
+28,class-conditional,200,0.9626779530588688
+28,class-conditional,210,0.898036253776435
+28,class-conditional,213,0.9489073561095722
+28,class-conditional,214,0.953941541186891
+28,class-conditional,219,0.9340148698884758
+28,class-conditional,231,0.9980879541108987
+28,class-conditional,232,0.3228346456692913
+28,class-conditional,234,0.9847328244274809
+28,patient-weighted class-conditional,105,0.980896686159844
+28,patient-weighted class-conditional,111,0.9995287464655985
+28,patient-weighted class-conditional,121,1.0
+28,patient-weighted class-conditional,200,0.9599846094651789
+28,patient-weighted class-conditional,210,0.9040785498489426
+28,patient-weighted class-conditional,213,0.948291782086796
+28,patient-weighted class-conditional,214,0.9530558015943312
+28,patient-weighted class-conditional,219,0.9479553903345725
+28,patient-weighted class-conditional,231,0.9980879541108987
+28,patient-weighted class-conditional,232,0.37851518560179975
+28,patient-weighted class-conditional,234,0.9865503453289712
+29,marginal,100,1.0
+29,marginal,111,0.9995287464655985
+29,marginal,113,1.0
+29,marginal,200,0.9911504424778761
+29,marginal,212,1.0
+29,marginal,214,0.9937998228520815
+29,marginal,221,0.9987628865979381
+29,marginal,222,0.9746070133010882
+29,marginal,231,0.9993626513702996
+29,marginal,233,0.6584335391615209
+29,marginal,234,0.9912758996728462
+29,patient-weighted,100,1.0
+29,patient-weighted,111,0.9995287464655985
+29,patient-weighted,113,1.0
+29,patient-weighted,200,0.9923047325894575
+29,patient-weighted,212,1.0
+29,patient-weighted,214,0.9942426926483614
+29,patient-weighted,221,0.9991752577319588
+29,patient-weighted,222,0.9802498992341797
+29,patient-weighted,231,0.9993626513702996
+29,patient-weighted,233,0.6746831329216769
+29,patient-weighted,234,0.9920029080334424
+29,class-conditional,100,1.0
+29,class-conditional,111,0.9990574929311969
+29,class-conditional,113,0.9994422755158952
+29,class-conditional,200,0.9857637552904963
+29,class-conditional,212,1.0
+29,class-conditional,214,0.9840566873339238
+29,class-conditional,221,0.9934020618556701
+29,class-conditional,222,0.9556630390971382
+29,class-conditional,231,0.9993626513702996
+29,class-conditional,233,0.5983100422489438
+29,class-conditional,234,0.9967284623773174
+29,patient-weighted class-conditional,100,1.0
+29,patient-weighted class-conditional,111,0.9990574929311969
+29,patient-weighted class-conditional,113,0.9994422755158952
+29,patient-weighted class-conditional,200,0.9873028087726049
+29,patient-weighted class-conditional,212,1.0
+29,patient-weighted class-conditional,214,0.9867139061116031
+29,patient-weighted class-conditional,221,0.9975257731958763
+29,patient-weighted class-conditional,222,0.9657396211205159
+29,patient-weighted class-conditional,231,0.9987253027405991
+29,patient-weighted class-conditional,233,0.631459213519662
+29,patient-weighted class-conditional,234,0.9912758996728462
+30,marginal,100,1.0
+30,marginal,103,1.0
+30,marginal,105,0.9762183235867447
+30,marginal,117,0.03261578604044357
+30,marginal,123,0.9980211081794196
+30,marginal,200,0.9826856483262794
+30,marginal,214,0.9809565987599645
+30,marginal,221,0.9612371134020619
+30,marginal,222,0.9181781539701733
+30,marginal,233,0.5381865453363666
+30,marginal,234,0.9829153035259905
+30,patient-weighted,100,1.0
+30,patient-weighted,103,1.0
+30,patient-weighted,105,0.9805068226120858
+30,patient-weighted,117,0.0502283105022831
+30,patient-weighted,123,0.9980211081794196
+30,patient-weighted,200,0.984609465178915
+30,patient-weighted,214,0.9862710363153233
+30,patient-weighted,221,0.9698969072164948
+30,patient-weighted,222,0.9262394195888755
+30,patient-weighted,233,0.5531361715957102
+30,patient-weighted,234,0.9843693202471828
+30,class-conditional,100,0.9995596653456627
+30,class-conditional,103,1.0
+30,class-conditional,105,0.9345029239766082
+30,class-conditional,117,0.012393998695368558
+30,class-conditional,123,0.9881266490765171
+30,class-conditional,200,0.9526741054251635
+30,class-conditional,214,0.920726306465899
+30,class-conditional,221,0.8721649484536083
+30,class-conditional,222,0.8186215235792019
+30,class-conditional,233,0.4988625284367891
+30,class-conditional,234,0.9843693202471828
+30,patient-weighted class-conditional,100,0.9995596653456627
+30,patient-weighted class-conditional,103,1.0
+30,patient-weighted class-conditional,105,0.9337231968810916
+30,patient-weighted class-conditional,117,0.010437051532941943
+30,patient-weighted class-conditional,123,0.9841688654353562
+30,patient-weighted class-conditional,200,0.9553674490188534
+30,patient-weighted class-conditional,214,0.91674047829938
+30,patient-weighted class-conditional,221,0.8630927835051546
+30,patient-weighted class-conditional,222,0.8101571946795647
+30,patient-weighted class-conditional,233,0.4991875203119922
+30,patient-weighted class-conditional,234,0.9810977826245002
+31,marginal,100,1.0
+31,marginal,103,1.0
+31,marginal,105,0.9961013645224172
+31,marginal,111,0.9995287464655985
+31,marginal,113,1.0
+31,marginal,121,1.0
+31,marginal,200,0.9923047325894575
+31,marginal,202,0.9582942830365511
+31,marginal,213,0.966451215758695
+31,marginal,214,0.9951284322409212
+31,marginal,222,0.9830713422007256
+31,patient-weighted,100,1.0
+31,patient-weighted,103,1.0
+31,patient-weighted,105,0.9964912280701754
+31,patient-weighted,111,0.9995287464655985
+31,patient-weighted,113,1.0
+31,patient-weighted,121,1.0
+31,patient-weighted,200,0.9926894959599846
+31,patient-weighted,202,0.9597000937207123
+31,patient-weighted,213,0.9667590027700831
+31,patient-weighted,214,0.9951284322409212
+31,patient-weighted,222,0.9834744054816607
+31,class-conditional,100,1.0
+31,class-conditional,103,1.0
+31,class-conditional,105,0.9820662768031189
+31,class-conditional,111,0.9995287464655985
+31,class-conditional,113,1.0
+31,class-conditional,121,1.0
+31,class-conditional,200,0.9676798768757214
+31,class-conditional,202,0.9526710402999062
+31,class-conditional,213,0.956294244382887
+31,class-conditional,214,0.9565987599645704
+31,class-conditional,222,0.9834744054816607
+31,patient-weighted class-conditional,100,1.0
+31,patient-weighted class-conditional,103,1.0
+31,patient-weighted class-conditional,105,0.9859649122807017
+31,patient-weighted class-conditional,111,0.9995287464655985
+31,patient-weighted class-conditional,113,1.0
+31,patient-weighted class-conditional,121,1.0
+31,patient-weighted class-conditional,200,0.9830704116968064
+31,patient-weighted class-conditional,202,0.9540768509840675
+31,patient-weighted class-conditional,213,0.9722991689750693
+31,patient-weighted class-conditional,214,0.970770593445527
+31,patient-weighted class-conditional,222,0.9834744054816607
+32,marginal,103,1.0
+32,marginal,105,0.9769980506822612
+32,marginal,111,0.9962299717247879
+32,marginal,117,0.03718199608610567
+32,marginal,123,0.9980211081794196
+32,marginal,202,0.8955014058106842
+32,marginal,212,1.0
+32,marginal,213,0.9325946445060018
+32,marginal,231,0.9968132568514978
+32,marginal,232,0.34758155230596177
+32,marginal,234,0.9832788077062886
+32,patient-weighted,103,1.0
+32,patient-weighted,105,0.9688109161793372
+32,patient-weighted,111,0.9924599434495759
+32,patient-weighted,117,0.02217873450750163
+32,patient-weighted,123,0.9953825857519789
+32,patient-weighted,202,0.8828491096532334
+32,patient-weighted,212,0.9996358339402768
+32,patient-weighted,213,0.9132040627885504
+32,patient-weighted,231,0.9961759082217974
+32,patient-weighted,232,0.29190101237345334
+32,patient-weighted,234,0.9814612868047983
+32,class-conditional,103,1.0
+32,class-conditional,105,0.9738791423001949
+32,class-conditional,111,0.9971724787935909
+32,class-conditional,117,0.06784083496412263
+32,class-conditional,123,0.9980211081794196
+32,class-conditional,202,0.9029990627928772
+32,class-conditional,212,1.0
+32,class-conditional,213,0.9581409664512157
+32,class-conditional,231,0.9980879541108987
+32,class-conditional,232,0.3655793025871766
+32,class-conditional,234,0.9843693202471828
+32,patient-weighted class-conditional,103,1.0
+32,patient-weighted class-conditional,105,0.9692007797270955
+32,patient-weighted class-conditional,111,0.9962299717247879
+32,patient-weighted class-conditional,117,0.03913894324853229
+32,patient-weighted class-conditional,123,0.9980211081794196
+32,patient-weighted class-conditional,202,0.895032802249297
+32,patient-weighted class-conditional,212,1.0
+32,patient-weighted class-conditional,213,0.9581409664512157
+32,patient-weighted class-conditional,231,0.9974506054811982
+32,patient-weighted class-conditional,232,0.3830146231721035
+32,patient-weighted class-conditional,234,0.985096328607779
+33,marginal,103,1.0
+33,marginal,117,0.1715590345727332
+33,marginal,123,0.9986807387862797
+33,marginal,202,0.9404873477038426
+33,marginal,212,1.0
+33,marginal,213,0.956294244382887
+33,marginal,214,0.9924712134632419
+33,marginal,221,0.9975257731958763
+33,marginal,228,1.0
+33,marginal,231,0.9993626513702996
+33,marginal,234,0.9887313704107598
+33,patient-weighted,103,1.0
+33,patient-weighted,117,0.16112198303979125
+33,patient-weighted,123,0.9986807387862797
+33,patient-weighted,202,0.9395501405810684
+33,patient-weighted,212,1.0
+33,patient-weighted,213,0.9550630963373345
+33,patient-weighted,214,0.9920283436669619
+33,patient-weighted,221,0.996701030927835
+33,patient-weighted,228,1.0
+33,patient-weighted,231,0.9993626513702996
+33,patient-weighted,234,0.9883678662304617
+33,class-conditional,103,1.0
+33,class-conditional,117,0.07501630789302022
+33,class-conditional,123,0.9980211081794196
+33,class-conditional,202,0.9095595126522962
+33,class-conditional,212,1.0
+33,class-conditional,213,0.96398891966759
+33,class-conditional,214,0.954384410983171
+33,class-conditional,221,0.9810309278350515
+33,class-conditional,228,0.9956118966357874
+33,class-conditional,231,0.9980879541108987
+33,class-conditional,234,0.9956379498364231
+33,patient-weighted class-conditional,103,1.0
+33,patient-weighted class-conditional,117,0.029354207436399216
+33,patient-weighted class-conditional,123,0.9980211081794196
+33,patient-weighted class-conditional,202,0.8987816307403936
+33,patient-weighted class-conditional,212,1.0
+33,patient-weighted class-conditional,213,0.9803016312711603
+33,patient-weighted class-conditional,214,0.9685562444641276
+33,patient-weighted class-conditional,221,0.9579381443298969
+33,patient-weighted class-conditional,228,0.9985372988785958
+33,patient-weighted class-conditional,231,0.9968132568514978
+33,patient-weighted class-conditional,234,0.9890948745910578
+34,marginal,103,1.0
+34,marginal,111,0.9990574929311969
+34,marginal,113,0.9994422755158952
+34,marginal,121,1.0
+34,marginal,202,0.9409559512652296
+34,marginal,210,0.8874622356495468
+34,marginal,214,0.9929140832595217
+34,marginal,219,0.9163568773234201
+34,marginal,221,0.9975257731958763
+34,marginal,222,0.9665457476823861
+34,marginal,232,0.5714285714285714
+34,patient-weighted,103,1.0
+34,patient-weighted,111,0.9995287464655985
+34,patient-weighted,113,1.0
+34,patient-weighted,121,1.0
+34,patient-weighted,202,0.9489222118088098
+34,patient-weighted,210,0.9112537764350453
+34,patient-weighted,214,0.9937998228520815
+34,patient-weighted,219,0.9368029739776952
+34,patient-weighted,221,0.9987628865979381
+34,patient-weighted,222,0.9762192664248287
+34,patient-weighted,232,0.6906636670416197
+34,class-conditional,103,1.0
+34,class-conditional,111,0.9990574929311969
+34,class-conditional,113,1.0
+34,class-conditional,121,1.0
+34,class-conditional,202,0.944236176194939
+34,class-conditional,210,0.8908610271903323
+34,class-conditional,214,0.9605845881310895
+34,class-conditional,219,0.9228624535315985
+34,class-conditional,221,0.9983505154639175
+34,class-conditional,222,0.9713825070536074
+34,class-conditional,232,0.8948256467941508
+34,patient-weighted class-conditional,103,1.0
+34,patient-weighted class-conditional,111,0.9995287464655985
+34,patient-weighted class-conditional,113,1.0
+34,patient-weighted class-conditional,121,1.0
+34,patient-weighted class-conditional,202,0.9512652296157451
+34,patient-weighted class-conditional,210,0.9161631419939577
+34,patient-weighted class-conditional,214,0.991585473870682
+34,patient-weighted class-conditional,219,0.9442379182156134
+34,patient-weighted class-conditional,221,0.9987628865979381
+34,patient-weighted class-conditional,222,0.9794437726723095
+34,patient-weighted class-conditional,232,0.9156355455568054
+35,marginal,105,0.9925925925925926
+35,marginal,111,0.9990574929311969
+35,marginal,121,1.0
+35,marginal,123,0.9986807387862797
+35,marginal,210,0.8795317220543807
+35,marginal,213,0.9550630963373345
+35,marginal,219,0.9098513011152416
+35,marginal,222,0.9609028617492946
+35,marginal,228,1.0
+35,marginal,233,0.6191095222619435
+35,marginal,234,0.9883678662304617
+35,patient-weighted,105,0.9953216374269006
+35,patient-weighted,111,0.9995287464655985
+35,patient-weighted,121,1.0
+35,patient-weighted,123,0.9986807387862797
+35,patient-weighted,210,0.9074773413897281
+35,patient-weighted,213,0.9621421975992613
+35,patient-weighted,219,0.9363382899628253
+35,patient-weighted,222,0.9758162031438936
+35,patient-weighted,228,1.0
+35,patient-weighted,233,0.6626584335391615
+35,patient-weighted,234,0.9916394038531443
+35,class-conditional,105,0.9610136452241715
+35,class-conditional,111,0.9905749293119699
+35,class-conditional,121,1.0
+35,class-conditional,123,0.9940633245382586
+35,class-conditional,210,0.7915407854984894
+35,class-conditional,213,0.9621421975992613
+35,class-conditional,219,0.8122676579925651
+35,class-conditional,222,0.8919790407093914
+35,class-conditional,228,0.9946367625548513
+35,class-conditional,233,0.49853753656158595
+35,class-conditional,234,0.9941839331152308
+35,patient-weighted class-conditional,105,0.9816764132553606
+35,patient-weighted class-conditional,111,0.9967012252591895
+35,patient-weighted class-conditional,121,1.0
+35,patient-weighted class-conditional,123,0.9980211081794196
+35,patient-weighted class-conditional,210,0.847809667673716
+35,patient-weighted class-conditional,213,0.9929208987380732
+35,patient-weighted class-conditional,219,0.8657063197026023
+35,patient-weighted class-conditional,222,0.9326884320838371
+35,patient-weighted class-conditional,228,0.999512432959532
+35,patient-weighted class-conditional,233,0.55833604159896
+35,patient-weighted class-conditional,234,0.9963649581970193
+36,marginal,103,1.0
+36,marginal,111,0.9995287464655985
+36,marginal,200,0.9915352058484033
+36,marginal,202,0.9479850046860356
+36,marginal,210,0.9086102719033232
+36,marginal,212,1.0
+36,marginal,221,0.9987628865979381
+36,marginal,228,1.0
+36,marginal,231,0.9993626513702996
+36,marginal,232,0.6861642294713161
+36,marginal,234,0.9916394038531443
+36,patient-weighted,103,1.0
+36,patient-weighted,111,0.9995287464655985
+36,patient-weighted,200,0.9923047325894575
+36,patient-weighted,202,0.9512652296157451
+36,patient-weighted,210,0.9135196374622356
+36,patient-weighted,212,1.0
+36,patient-weighted,221,0.9987628865979381
+36,patient-weighted,228,1.0
+36,patient-weighted,231,0.9993626513702996
+36,patient-weighted,232,0.7075365579302587
+36,patient-weighted,234,0.9920029080334424
+36,class-conditional,103,1.0
+36,class-conditional,111,0.9995287464655985
+36,class-conditional,200,0.984609465178915
+36,class-conditional,202,0.9451733833177132
+36,class-conditional,210,0.9010574018126888
+36,class-conditional,212,1.0
+36,class-conditional,221,0.9987628865979381
+36,class-conditional,228,0.9975621647976597
+36,class-conditional,231,0.9987253027405991
+36,class-conditional,232,0.33070866141732286
+36,class-conditional,234,0.985096328607779
+36,patient-weighted class-conditional,103,1.0
+36,patient-weighted class-conditional,111,0.9995287464655985
+36,patient-weighted class-conditional,200,0.9865332820315506
+36,patient-weighted class-conditional,202,0.9489222118088098
+36,patient-weighted class-conditional,210,0.9082326283987915
+36,patient-weighted class-conditional,212,1.0
+36,patient-weighted class-conditional,221,0.9991752577319588
+36,patient-weighted class-conditional,228,0.9990248659190639
+36,patient-weighted class-conditional,231,0.9987253027405991
+36,patient-weighted class-conditional,232,0.37851518560179975
+36,patient-weighted class-conditional,234,0.9865503453289712
+37,marginal,105,0.9953216374269006
+37,marginal,111,0.9995287464655985
+37,marginal,113,1.0
+37,marginal,123,0.9986807387862797
+37,marginal,202,0.9470477975632615
+37,marginal,212,1.0
+37,marginal,214,0.9937998228520815
+37,marginal,219,0.9330855018587361
+37,marginal,222,0.9746070133010882
+37,marginal,228,1.0
+37,marginal,232,0.6664791901012374
+37,patient-weighted,105,0.9953216374269006
+37,patient-weighted,111,0.9995287464655985
+37,patient-weighted,113,1.0
+37,patient-weighted,123,0.9986807387862797
+37,patient-weighted,202,0.9512652296157451
+37,patient-weighted,212,1.0
+37,patient-weighted,214,0.9942426926483614
+37,patient-weighted,219,0.9442379182156134
+37,patient-weighted,222,0.9778315195485692
+37,patient-weighted,228,1.0
+37,patient-weighted,232,0.7103487064116986
+37,class-conditional,105,0.9836257309941521
+37,class-conditional,111,0.9995287464655985
+37,class-conditional,113,1.0
+37,class-conditional,123,0.9986807387862797
+37,class-conditional,202,0.9489222118088098
+37,class-conditional,212,1.0
+37,class-conditional,214,0.9601417183348095
+37,class-conditional,219,0.9349442379182156
+37,class-conditional,222,0.9790407093913744
+37,class-conditional,228,0.9960994636762555
+37,class-conditional,232,0.8998875140607424
+37,patient-weighted class-conditional,105,0.9883040935672515
+37,patient-weighted class-conditional,111,0.9995287464655985
+37,patient-weighted class-conditional,113,1.0
+37,patient-weighted class-conditional,123,0.9986807387862797
+37,patient-weighted class-conditional,202,0.9536082474226805
+37,patient-weighted class-conditional,212,1.0
+37,patient-weighted class-conditional,214,0.9853852967227635
+37,patient-weighted class-conditional,219,0.9521375464684015
+37,patient-weighted class-conditional,222,0.9826682789197904
+37,patient-weighted class-conditional,228,0.9990248659190639
+37,patient-weighted class-conditional,232,0.9156355455568054
+38,marginal,103,1.0
+38,marginal,113,0.9988845510317903
+38,marginal,123,0.9980211081794196
+38,marginal,202,0.8997188378631678
+38,marginal,212,1.0
+38,marginal,222,0.9274486094316807
+38,marginal,228,0.999512432959532
+38,marginal,231,0.9987253027405991
+38,marginal,232,0.3695163104611924
+38,marginal,233,0.5541111472213195
+38,marginal,234,0.9843693202471828
+38,patient-weighted,103,1.0
+38,patient-weighted,113,0.9994422755158952
+38,patient-weighted,123,0.9986807387862797
+38,patient-weighted,202,0.9404873477038426
+38,patient-weighted,212,1.0
+38,patient-weighted,222,0.9657396211205159
+38,patient-weighted,228,1.0
+38,patient-weighted,231,0.9993626513702996
+38,patient-weighted,232,0.562429696287964
+38,patient-weighted,233,0.631459213519662
+38,patient-weighted,234,0.9887313704107598
+38,class-conditional,103,1.0
+38,class-conditional,113,0.9988845510317903
+38,class-conditional,123,0.9980211081794196
+38,class-conditional,202,0.9029990627928772
+38,class-conditional,212,1.0
+38,class-conditional,222,0.9294639258363563
+38,class-conditional,228,0.9975621647976597
+38,class-conditional,231,0.9980879541108987
+38,class-conditional,232,0.8042744656917885
+38,class-conditional,233,0.5508612284692883
+38,class-conditional,234,0.9923664122137404
+38,patient-weighted class-conditional,103,1.0
+38,patient-weighted class-conditional,113,0.9994422755158952
+38,patient-weighted class-conditional,123,0.9986807387862797
+38,patient-weighted class-conditional,202,0.9353327085285849
+38,patient-weighted class-conditional,212,1.0
+38,patient-weighted class-conditional,222,0.9604997984683595
+38,patient-weighted class-conditional,228,0.9990248659190639
+38,patient-weighted class-conditional,231,0.9987253027405991
+38,patient-weighted class-conditional,232,0.7165354330708661
+38,patient-weighted class-conditional,233,0.6139096522586935
+38,patient-weighted class-conditional,234,0.9909123954925482
+39,marginal,111,0.8114985862393967
+39,marginal,117,0.0006523157208088715
+39,marginal,123,0.8951187335092349
+39,marginal,200,0.9038091573682185
+39,marginal,202,0.8055295220243673
+39,marginal,210,0.6280211480362538
+39,marginal,213,0.12003693444136658
+39,marginal,219,0.5441449814126395
+39,marginal,221,0.7954639175257732
+39,marginal,232,0.20528683914510687
+39,marginal,233,0.42931426714332144
+39,patient-weighted,111,0.8020735155513666
+39,patient-weighted,117,0.0006523157208088715
+39,patient-weighted,123,0.8865435356200527
+39,patient-weighted,200,0.8995767602924202
+39,patient-weighted,202,0.8022492970946579
+39,patient-weighted,210,0.6231117824773413
+39,patient-weighted,213,0.10957217605417051
+39,patient-weighted,219,0.5306691449814126
+39,patient-weighted,221,0.7888659793814433
+39,patient-weighted,232,0.2047244094488189
+39,patient-weighted,233,0.4250893727656809
+39,class-conditional,111,0.793119698397738
+39,class-conditional,117,0.001304631441617743
+39,class-conditional,123,0.8786279683377308
+39,class-conditional,200,0.9134282416313967
+39,class-conditional,202,0.816776007497657
+39,class-conditional,210,0.6287764350453172
+39,class-conditional,213,0.2360726377346876
+39,class-conditional,219,0.5227695167286245
+39,class-conditional,221,0.7859793814432989
+39,class-conditional,232,0.5573678290213723
+39,class-conditional,233,0.44653883652908677
+39,patient-weighted class-conditional,111,0.7926484448633365
+39,patient-weighted class-conditional,117,0.001304631441617743
+39,patient-weighted class-conditional,123,0.8786279683377308
+39,patient-weighted class-conditional,200,0.9191996921893035
+39,patient-weighted class-conditional,202,0.816776007497657
+39,patient-weighted class-conditional,210,0.6401057401812689
+39,patient-weighted class-conditional,213,0.2486919052016005
+39,patient-weighted class-conditional,219,0.5227695167286245
+39,patient-weighted class-conditional,221,0.7859793814432989
+39,patient-weighted class-conditional,232,0.8959505061867267
+39,patient-weighted class-conditional,233,0.44978875528111795
+40,marginal,103,1.0
+40,marginal,117,0.011741682974559686
+40,marginal,121,0.9983879634605051
+40,marginal,123,0.9901055408970977
+40,marginal,200,0.9515198153135821
+40,marginal,202,0.8580131208997188
+40,marginal,212,0.9989075018208303
+40,marginal,213,0.7802400738688827
+40,marginal,214,0.9193976970770593
+40,marginal,232,0.2373453318335208
+40,marginal,233,0.495937601559961
+40,patient-weighted,103,0.9995196926032661
+40,patient-weighted,117,0.011089367253750815
+40,patient-weighted,121,0.9983879634605051
+40,patient-weighted,123,0.9854881266490765
+40,patient-weighted,200,0.9492112350904194
+40,patient-weighted,202,0.851921274601687
+40,patient-weighted,212,0.9989075018208303
+40,patient-weighted,213,0.7023699599876885
+40,patient-weighted,214,0.9074402125775022
+40,patient-weighted,232,0.23340832395950506
+40,patient-weighted,233,0.4930126746831329
+40,class-conditional,103,1.0
+40,class-conditional,117,0.012393998695368558
+40,class-conditional,121,0.99892530897367
+40,class-conditional,123,0.9881266490765171
+40,class-conditional,200,0.9338207002693344
+40,class-conditional,202,0.8622305529522024
+40,class-conditional,212,0.9989075018208303
+40,class-conditional,213,0.8208679593721145
+40,class-conditional,214,0.8932683790965457
+40,class-conditional,232,0.7193475815523059
+40,class-conditional,233,0.4692882677933052
+40,patient-weighted class-conditional,103,1.0
+40,patient-weighted class-conditional,117,0.011089367253750815
+40,patient-weighted class-conditional,121,0.99892530897367
+40,patient-weighted class-conditional,123,0.9854881266490765
+40,patient-weighted class-conditional,200,0.9569065025009619
+40,patient-weighted class-conditional,202,0.8598875351452671
+40,patient-weighted class-conditional,212,0.9989075018208303
+40,patient-weighted class-conditional,213,0.8073253308710372
+40,patient-weighted class-conditional,214,0.9198405668733393
+40,patient-weighted class-conditional,232,0.9122609673790776
+40,patient-weighted class-conditional,233,0.5004874878128047
+41,marginal,100,1.0
+41,marginal,105,0.9953216374269006
+41,marginal,111,0.9995287464655985
+41,marginal,121,1.0
+41,marginal,202,0.9470477975632615
+41,marginal,210,0.904833836858006
+41,marginal,212,1.0
+41,marginal,221,0.9987628865979381
+41,marginal,222,0.9746070133010882
+41,marginal,231,0.9993626513702996
+41,marginal,232,0.6698537682789651
+41,patient-weighted,100,1.0
+41,patient-weighted,105,0.9953216374269006
+41,patient-weighted,111,0.9995287464655985
+41,patient-weighted,121,1.0
+41,patient-weighted,202,0.950796626054358
+41,patient-weighted,210,0.9135196374622356
+41,patient-weighted,212,1.0
+41,patient-weighted,221,0.9987628865979381
+41,patient-weighted,222,0.977428456267634
+41,patient-weighted,231,0.9993626513702996
+41,patient-weighted,232,0.7041619797525309
+41,class-conditional,100,1.0
+41,class-conditional,105,0.9847953216374269
+41,class-conditional,111,0.9995287464655985
+41,class-conditional,121,1.0
+41,class-conditional,202,0.9498594189315839
+41,class-conditional,210,0.9040785498489426
+41,class-conditional,212,1.0
+41,class-conditional,221,0.9987628865979381
+41,class-conditional,222,0.9790407093913744
+41,class-conditional,231,0.9987253027405991
+41,class-conditional,232,0.8998875140607424
+41,patient-weighted class-conditional,100,1.0
+41,patient-weighted class-conditional,105,0.9851851851851852
+41,patient-weighted class-conditional,111,0.9995287464655985
+41,patient-weighted class-conditional,121,1.0
+41,patient-weighted class-conditional,202,0.9526710402999062
+41,patient-weighted class-conditional,210,0.9078549848942599
+41,patient-weighted class-conditional,212,1.0
+41,patient-weighted class-conditional,221,0.9991752577319588
+41,patient-weighted class-conditional,222,0.9802498992341797
+41,patient-weighted class-conditional,231,0.9987253027405991
+41,patient-weighted class-conditional,232,0.5241844769403825
+42,marginal,100,1.0
+42,marginal,103,1.0
+42,marginal,105,0.9961013645224172
+42,marginal,200,0.9923047325894575
+42,marginal,202,0.9582942830365511
+42,marginal,210,0.9259818731117825
+42,marginal,212,1.0
+42,marginal,213,0.9661434287473069
+42,marginal,228,1.0
+42,marginal,231,0.9993626513702996
+42,marginal,234,0.9934569247546347
+42,patient-weighted,100,1.0
+42,patient-weighted,103,1.0
+42,patient-weighted,105,0.9961013645224172
+42,patient-weighted,200,0.9923047325894575
+42,patient-weighted,202,0.9582942830365511
+42,patient-weighted,210,0.9271148036253777
+42,patient-weighted,212,1.0
+42,patient-weighted,213,0.966451215758695
+42,patient-weighted,228,1.0
+42,patient-weighted,231,0.9993626513702996
+42,patient-weighted,234,0.9934569247546347
+42,class-conditional,100,1.0
+42,class-conditional,103,1.0
+42,class-conditional,105,0.9832358674463938
+42,class-conditional,200,0.9730665640631012
+42,class-conditional,202,0.9531396438612934
+42,class-conditional,210,0.9104984894259819
+42,class-conditional,212,1.0
+42,class-conditional,213,0.961218836565097
+42,class-conditional,228,0.9951243295953194
+42,class-conditional,231,0.9987253027405991
+42,class-conditional,234,0.9974554707379135
+42,patient-weighted class-conditional,100,1.0
+42,patient-weighted class-conditional,103,1.0
+42,patient-weighted class-conditional,105,0.9812865497076023
+42,patient-weighted class-conditional,200,0.9622931896883417
+42,patient-weighted class-conditional,202,0.9493908153701968
+42,patient-weighted class-conditional,210,0.9044561933534743
+42,patient-weighted class-conditional,212,1.0
+42,patient-weighted class-conditional,213,0.9458294859956909
+42,patient-weighted class-conditional,228,0.9917113603120429
+42,patient-weighted class-conditional,231,0.9980879541108987
+42,patient-weighted class-conditional,234,0.9890948745910578
+43,marginal,100,1.0
+43,marginal,113,0.9966536530953709
+43,marginal,117,0.021526418786692758
+43,marginal,200,0.9753751442862639
+43,marginal,202,0.8767572633552015
+43,marginal,210,0.7817220543806647
+43,marginal,212,0.9996358339402768
+43,marginal,213,0.9067405355493998
+43,marginal,221,0.9228865979381443
+43,marginal,228,0.9980497318381277
+43,marginal,233,0.512187195320117
+43,patient-weighted,100,1.0
+43,patient-weighted,113,0.9966536530953709
+43,patient-weighted,117,0.02217873450750163
+43,patient-weighted,200,0.9769141977683724
+43,patient-weighted,202,0.8814432989690721
+43,patient-weighted,210,0.790785498489426
+43,patient-weighted,212,0.9996358339402768
+43,patient-weighted,213,0.912588488765774
+43,patient-weighted,221,0.9344329896907216
+43,patient-weighted,228,0.9990248659190639
+43,patient-weighted,233,0.5167370815729607
+43,class-conditional,100,0.9995596653456627
+43,class-conditional,113,0.9648633575013943
+43,class-conditional,117,0.0045662100456621
+43,class-conditional,200,0.9411312043093497
+43,class-conditional,202,0.8472352389878163
+43,class-conditional,210,0.7039274924471299
+43,class-conditional,212,0.9978150036416606
+43,class-conditional,213,0.5158510310864881
+43,class-conditional,221,0.8404123711340206
+43,class-conditional,228,0.9882983910287665
+43,class-conditional,233,0.48878778030549236
+43,patient-weighted class-conditional,100,0.9995596653456627
+43,patient-weighted class-conditional,113,0.9604015616285555
+43,patient-weighted class-conditional,117,0.0045662100456621
+43,patient-weighted class-conditional,200,0.9403616775682955
+43,patient-weighted class-conditional,202,0.8439550140581068
+43,patient-weighted class-conditional,210,0.7012839879154078
+43,patient-weighted class-conditional,212,0.9974508375819373
+43,patient-weighted class-conditional,213,0.46999076638965837
+43,patient-weighted class-conditional,221,0.8325773195876288
+43,patient-weighted class-conditional,228,0.9858605558264262
+43,patient-weighted class-conditional,233,0.48521286967825805
+44,marginal,100,1.0
+44,marginal,105,0.9957115009746589
+44,marginal,113,1.0
+44,marginal,121,1.0
+44,marginal,123,0.9986807387862797
+44,marginal,202,0.9578256794751641
+44,marginal,212,1.0
+44,marginal,221,1.0
+44,marginal,222,0.9830713422007256
+44,marginal,228,1.0
+44,marginal,231,0.9993626513702996
+44,patient-weighted,100,1.0
+44,patient-weighted,105,0.9964912280701754
+44,patient-weighted,113,1.0
+44,patient-weighted,121,1.0
+44,patient-weighted,123,0.9986807387862797
+44,patient-weighted,202,0.9606373008434864
+44,patient-weighted,212,1.0
+44,patient-weighted,221,1.0
+44,patient-weighted,222,0.9838774687625957
+44,patient-weighted,228,1.0
+44,patient-weighted,231,0.9993626513702996
+44,class-conditional,100,1.0
+44,class-conditional,105,0.9855750487329434
+44,class-conditional,113,1.0
+44,class-conditional,121,1.0
+44,class-conditional,123,0.9986807387862797
+44,class-conditional,202,0.9526710402999062
+44,class-conditional,212,1.0
+44,class-conditional,221,0.9991752577319588
+44,class-conditional,222,0.9826682789197904
+44,class-conditional,228,0.9975621647976597
+44,class-conditional,231,0.9993626513702996
+44,patient-weighted class-conditional,100,1.0
+44,patient-weighted class-conditional,105,0.9871345029239766
+44,patient-weighted class-conditional,113,1.0
+44,patient-weighted class-conditional,121,1.0
+44,patient-weighted class-conditional,123,0.9986807387862797
+44,patient-weighted class-conditional,202,0.9550140581068416
+44,patient-weighted class-conditional,212,1.0
+44,patient-weighted class-conditional,221,0.9995876288659794
+44,patient-weighted class-conditional,222,0.9826682789197904
+44,patient-weighted class-conditional,228,0.9975621647976597
+44,patient-weighted class-conditional,231,0.9987253027405991
+45,marginal,100,1.0
+45,marginal,103,1.0
+45,marginal,113,0.9994422755158952
+45,marginal,123,0.9986807387862797
+45,marginal,202,0.9339268978444236
+45,marginal,210,0.8746223564954683
+45,marginal,212,1.0
+45,marginal,214,0.991585473870682
+45,marginal,219,0.9024163568773235
+45,marginal,222,0.9592906086255543
+45,marginal,233,0.6100097497562561
+45,patient-weighted,100,1.0
+45,patient-weighted,103,1.0
+45,patient-weighted,113,1.0
+45,patient-weighted,123,0.9986807387862797
+45,patient-weighted,202,0.9479850046860356
+45,patient-weighted,210,0.9070996978851964
+45,patient-weighted,212,1.0
+45,patient-weighted,214,0.9937998228520815
+45,patient-weighted,219,0.9354089219330854
+45,patient-weighted,222,0.9758162031438936
+45,patient-weighted,233,0.6616834579135522
+45,class-conditional,100,0.9995596653456627
+45,class-conditional,103,1.0
+45,class-conditional,113,0.9899609592861126
+45,class-conditional,123,0.9920844327176781
+45,class-conditional,202,0.8734770384254921
+45,class-conditional,210,0.7601963746223565
+45,class-conditional,212,0.9989075018208303
+45,class-conditional,214,0.9180690876882197
+45,class-conditional,219,0.7662639405204461
+45,class-conditional,222,0.8536880290205562
+45,class-conditional,233,0.49853753656158595
+45,patient-weighted class-conditional,100,1.0
+45,patient-weighted class-conditional,103,1.0
+45,patient-weighted class-conditional,113,0.9983268265476855
+45,patient-weighted class-conditional,123,0.9967018469656992
+45,patient-weighted class-conditional,202,0.8931583880037488
+45,patient-weighted class-conditional,210,0.8164652567975831
+45,patient-weighted class-conditional,212,0.9996358339402768
+45,patient-weighted class-conditional,214,0.9738706820194862
+45,patient-weighted class-conditional,219,0.8396840148698885
+45,patient-weighted class-conditional,222,0.9072954453849255
+45,patient-weighted class-conditional,233,0.5264868378290543
+46,marginal,103,1.0
+46,marginal,105,0.9738791423001949
+46,marginal,111,0.9962299717247879
+46,marginal,113,0.9983268265476855
+46,marginal,121,1.0
+46,marginal,200,0.9823008849557522
+46,marginal,202,0.8926897844423618
+46,marginal,210,0.81797583081571
+46,marginal,232,0.3323959505061867
+46,marginal,233,0.5320116997075073
+46,marginal,234,0.9825517993456925
+46,patient-weighted,103,1.0
+46,patient-weighted,105,0.9894736842105263
+46,patient-weighted,111,0.9990574929311969
+46,patient-weighted,113,0.9994422755158952
+46,patient-weighted,121,1.0
+46,patient-weighted,200,0.9888418622547134
+46,patient-weighted,202,0.9245548266166823
+46,patient-weighted,210,0.8670694864048338
+46,patient-weighted,232,0.46794150731158607
+46,patient-weighted,233,0.5992850178745531
+46,patient-weighted,234,0.9880043620501636
+46,class-conditional,103,1.0
+46,class-conditional,105,0.9692007797270955
+46,class-conditional,111,0.9962299717247879
+46,class-conditional,113,0.9983268265476855
+46,class-conditional,121,1.0
+46,class-conditional,200,0.9749903809157369
+46,class-conditional,202,0.8903467666354264
+46,class-conditional,210,0.8077794561933535
+46,class-conditional,232,0.3357705286839145
+46,class-conditional,233,0.5248618784530387
+46,class-conditional,234,0.9825517993456925
+46,patient-weighted class-conditional,103,1.0
+46,patient-weighted class-conditional,105,0.9820662768031189
+46,patient-weighted class-conditional,111,0.9976437323279924
+46,patient-weighted class-conditional,113,0.9994422755158952
+46,patient-weighted class-conditional,121,1.0
+46,patient-weighted class-conditional,200,0.9849942285494421
+46,patient-weighted class-conditional,202,0.9208059981255857
+46,patient-weighted class-conditional,210,0.8602719033232629
+46,patient-weighted class-conditional,232,0.9156355455568054
+46,patient-weighted class-conditional,233,0.5830354241143971
+46,patient-weighted class-conditional,234,0.9967284623773174
+47,marginal,100,0.9995596653456627
+47,marginal,111,0.883129123468426
+47,marginal,117,0.003913894324853229
+47,marginal,121,0.9973132724341752
+47,marginal,200,0.9292035398230089
+47,marginal,210,0.6839123867069486
+47,marginal,212,0.9974508375819373
+47,marginal,213,0.3564173591874423
+47,marginal,219,0.675185873605948
+47,marginal,232,0.21597300337457817
+47,marginal,233,0.47253818654533636
+47,patient-weighted,100,0.9995596653456627
+47,patient-weighted,111,0.8704052780395853
+47,patient-weighted,117,0.0032615786040443573
+47,patient-weighted,121,0.9973132724341752
+47,patient-weighted,200,0.9253559061177375
+47,patient-weighted,210,0.6729607250755287
+47,patient-weighted,212,0.9974508375819373
+47,patient-weighted,213,0.2960911049553709
+47,patient-weighted,219,0.6617100371747212
+47,patient-weighted,232,0.21372328458942633
+47,patient-weighted,233,0.4686382840428989
+47,class-conditional,100,0.9995596653456627
+47,class-conditional,111,0.8727615457115928
+47,class-conditional,117,0.0045662100456621
+47,class-conditional,121,0.9978506179473401
+47,class-conditional,200,0.9272797229703732
+47,class-conditional,210,0.68202416918429
+47,class-conditional,212,0.9974508375819373
+47,class-conditional,213,0.41582025238534936
+47,class-conditional,219,0.6663568773234201
+47,class-conditional,232,0.5517435320584927
+47,class-conditional,233,0.4744881377965551
+47,patient-weighted class-conditional,100,0.9995596653456627
+47,patient-weighted class-conditional,111,0.8619227144203582
+47,patient-weighted class-conditional,117,0.0032615786040443573
+47,patient-weighted class-conditional,121,0.9978506179473401
+47,patient-weighted class-conditional,200,0.9372835706040785
+47,patient-weighted class-conditional,210,0.6891993957703928
+47,patient-weighted class-conditional,212,0.9967225054624909
+47,patient-weighted class-conditional,213,0.407202216066482
+47,patient-weighted class-conditional,219,0.6579925650557621
+47,patient-weighted class-conditional,232,0.9026996625421823
+47,patient-weighted class-conditional,233,0.4809879753006175
+48,marginal,100,1.0
+48,marginal,103,1.0
+48,marginal,121,1.0
+48,marginal,123,0.9980211081794196
+48,marginal,200,0.9830704116968064
+48,marginal,202,0.8969072164948454
+48,marginal,213,0.9362880886426593
+48,marginal,222,0.9222087867795243
+48,marginal,228,0.999512432959532
+48,marginal,232,0.35826771653543305
+48,marginal,233,0.5453363665908352
+48,patient-weighted,100,1.0
+48,patient-weighted,103,1.0
+48,patient-weighted,121,1.0
+48,patient-weighted,123,0.9986807387862797
+48,patient-weighted,200,0.990765679107349
+48,patient-weighted,202,0.9358013120899719
+48,patient-weighted,213,0.9544475223145583
+48,patient-weighted,222,0.9600967351874244
+48,patient-weighted,228,1.0
+48,patient-weighted,232,0.5129358830146231
+48,patient-weighted,233,0.6158596035099122
+48,class-conditional,100,1.0
+48,class-conditional,103,1.0
+48,class-conditional,121,1.0
+48,class-conditional,123,0.9980211081794196
+48,class-conditional,200,0.9792227779915352
+48,class-conditional,202,0.901124648547329
+48,class-conditional,213,0.982148353339489
+48,class-conditional,222,0.9270455461507456
+48,class-conditional,228,0.9985372988785958
+48,class-conditional,232,0.9100112485939258
+48,class-conditional,233,0.5453363665908352
+48,patient-weighted class-conditional,100,1.0
+48,patient-weighted class-conditional,103,1.0
+48,patient-weighted class-conditional,121,1.0
+48,patient-weighted class-conditional,123,0.9986807387862797
+48,patient-weighted class-conditional,200,0.990765679107349
+48,patient-weighted class-conditional,202,0.9353327085285849
+48,patient-weighted class-conditional,213,0.9929208987380732
+48,patient-weighted class-conditional,222,0.9621120515921
+48,patient-weighted class-conditional,228,0.999512432959532
+48,patient-weighted class-conditional,232,0.9156355455568054
+48,patient-weighted class-conditional,233,0.6145596360090998
+49,marginal,100,1.0
+49,marginal,103,1.0
+49,marginal,200,0.990765679107349
+49,marginal,202,0.9381443298969072
+49,marginal,210,0.8795317220543807
+49,marginal,212,1.0
+49,marginal,213,0.9550630963373345
+49,marginal,214,0.9920283436669619
+49,marginal,219,0.9098513011152416
+49,marginal,222,0.9613059250302297
+49,marginal,233,0.6194345141371466
+49,patient-weighted,100,1.0
+49,patient-weighted,103,1.0
+49,patient-weighted,200,0.9911504424778761
+49,patient-weighted,202,0.9465791940018744
+49,patient-weighted,210,0.9037009063444109
+49,patient-weighted,212,1.0
+49,patient-weighted,213,0.9615266235764851
+49,patient-weighted,214,0.9937998228520815
+49,patient-weighted,219,0.9307620817843866
+49,patient-weighted,222,0.9742039500201531
+49,patient-weighted,233,0.6564835879103023
+49,class-conditional,100,1.0
+49,class-conditional,103,1.0
+49,class-conditional,200,0.8761061946902655
+49,class-conditional,202,0.8734770384254921
+49,class-conditional,210,0.763595166163142
+49,class-conditional,212,0.9992716678805535
+49,class-conditional,213,0.9421360418590335
+49,class-conditional,214,0.9047829937998229
+49,class-conditional,219,0.7727695167286245
+49,class-conditional,222,0.8613462313583232
+49,class-conditional,233,0.4358141046473838
+49,patient-weighted class-conditional,100,1.0
+49,patient-weighted class-conditional,103,1.0
+49,patient-weighted class-conditional,200,0.9811465948441709
+49,patient-weighted class-conditional,202,0.8889409559512652
+49,patient-weighted class-conditional,210,0.8077794561933535
+49,patient-weighted class-conditional,212,0.9996358339402768
+49,patient-weighted class-conditional,213,0.9904586026469683
+49,patient-weighted class-conditional,214,0.9734278122232064
+49,patient-weighted class-conditional,219,0.8276022304832714
+49,patient-weighted class-conditional,222,0.8992341797662233
+49,patient-weighted class-conditional,233,0.5222619434514137
