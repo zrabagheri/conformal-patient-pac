@@ -1,6 +1,6 @@
 # Patient-level conformal prediction for clustered clinical data
 
-Code and results for the manuscript *"Where conformal guarantees break for patient-level physiological data, and a patient-and-class guarantee that holds"* (Zahra Bagheri; manuscript in preparation).
+Code and results for the manuscript *"Where conformal guarantees break for patient-level physiological data, and a patient-and-class guarantee that holds"* (Zahra Bagheri; submitted).
 
 Most clinical datasets hold many records per patient: heartbeats, sensor windows, repeat visits. Standard conformal prediction treats every record as exchangeable and gives a guarantee averaged over all records. This repository tests what happens to individual patients and rare classes under that assumption, and evaluates calibration methods that treat the patient as the unit:
 
