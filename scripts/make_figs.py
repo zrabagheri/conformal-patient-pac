@@ -39,7 +39,7 @@ ax[1].set_xticks(range(2), [v[0] for v in vals]); ax[1].set_ylim(0, 1.05); pct(a
 ax[1].set_ylabel('Patients with coverage below 90%'); ax[1].set_title('b  Personal calibration with early samples', loc='left', pad=40)
 ax[1].legend(frameon=False, fontsize=8, loc='lower left', bbox_to_anchor=(0, 1.0), ncol=1, borderaxespad=0.2)
 for a in ax: style(a)
-plt.tight_layout(); plt.savefig('figures/Figure1_calibration_source.png', dpi=300); plt.close()
+plt.tight_layout(); plt.savefig('figures/Figure1_calibration_source.png', dpi=300); plt.savefig('figures/Figure1_calibration_source.tiff', dpi=600, pil_kwargs={'compression': 'tiff_lzw'}); plt.close()
 
 # ---------- Figure 2: rare classes and subgroups (MIT-BIH, FLCHAIN) ----------
 F = pd.read_csv('results/flc_50splits.csv')
@@ -60,7 +60,7 @@ ax[1].set_xticks(range(5), xl2); ax[1].set_xlabel('Age group (years) or outcome'
 ax[1].set_title('b  FLCHAIN, 50 random splits', loc='left')
 for a in ax:
     a.axhline(.9, ls='--', color='#666', lw=1); a.set_ylim(0, 1.05); pct(a); style(a); a.legend(frameon=False, fontsize=8, loc='lower left')
-plt.tight_layout(); plt.savefig('figures/Figure2_rare_classes_subgroups.png', dpi=300); plt.close()
+plt.tight_layout(); plt.savefig('figures/Figure2_rare_classes_subgroups.png', dpi=300); plt.savefig('figures/Figure2_rare_classes_subgroups.tiff', dpi=600, pil_kwargs={'compression': 'tiff_lzw'}); plt.close()
 
 # ---------- Figure 3: design-effect check ----------
 r = pd.read_csv('results/formula_check.csv')
@@ -74,7 +74,7 @@ ax.scatter([], [], marker='D', color=ORANGE, label='Real data (200 patient split
 m = max(r.observed_sd.max(), r.predicted_sd.max()) * 1.1; ax.plot([0, m], [0, m], ls='--', color=GREY, lw=1)
 ax.set_xscale('log'); ax.set_yscale('log'); ax.set_xlabel('Predicted SD of coverage (design-effect formula)'); ax.set_ylabel('Observed SD of coverage')
 ax.legend(frameon=False, fontsize=8, loc='upper left'); ax.spines[['top', 'right']].set_visible(False)
-plt.tight_layout(); plt.savefig('figures/Figure3_design_effect.png', dpi=300); plt.close()
+plt.tight_layout(); plt.savefig('figures/Figure3_design_effect.png', dpi=300); plt.savefig('figures/Figure3_design_effect.tiff', dpi=600, pil_kwargs={'compression': 'tiff_lzw'}); plt.close()
 
 # ---------- Figure 4: Icentia11k, both base models ----------
 C = pd.read_csv('results/icentia2.csv')
@@ -97,5 +97,5 @@ for i, mod in enumerate(['gradient boosting', '1D-CNN']):
             a.set_ylim(0.8, 2.6); a.set_ylabel('Labels per set')
         if i == 1: a.set_xlabel('Calibration patients')
 h, l = ax[0, 0].get_legend_handles_labels(); fig.legend(h, l, frameon=False, fontsize=8.5, loc='lower center', ncol=4)
-plt.tight_layout(rect=(0, 0.05, 1, 1)); plt.savefig('figures/Figure4_icentia_methods.png', dpi=300); plt.close()
+plt.tight_layout(rect=(0, 0.05, 1, 1)); plt.savefig('figures/Figure4_icentia_methods.png', dpi=300); plt.savefig('figures/Figure4_icentia_methods.tiff', dpi=600, pil_kwargs={'compression': 'tiff_lzw'}); plt.close()
 print('done')
